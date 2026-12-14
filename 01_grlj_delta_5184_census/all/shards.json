@@ -1,0 +1,23 @@
+{
+  "format": "rfc1952-concatenated-gzip-members",
+  "total_knots": 5184,
+  "total_hands": 10368,
+  "uncompressed_bytes": 913416841,
+  "uncompressed_sha256": "8d54c8361ca30a17cf51bf6d45601e50a24de3f1e04d6971326b9deffc72c54e",
+  "parts": [
+    "proofs.bin.gz.part00",
+    "proofs.bin.gz.part01",
+    "proofs.bin.gz.part02",
+    "proofs.bin.gz.part03",
+    "proofs.bin.gz.part04",
+    "proofs.bin.gz.part05",
+    "proofs.bin.gz.part06",
+    "proofs.bin.gz.part07",
+    "proofs.bin.gz.part08",
+    "proofs.bin.gz.part09",
+    "proofs.bin.gz.part10",
+    "proofs.bin.gz.part11",
+    "proofs.bin.gz.part12",
+    "proofs.bin.gz.part13"
+  ]
+}
