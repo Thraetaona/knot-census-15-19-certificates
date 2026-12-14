@@ -1,0 +1,41 @@
+{
+  "upload_type": "dataset",
+  "publication_date": "2026-12-14",
+  "title": "Machine-Verified Concordance, Ribbon, Finite-Quotient, and Khovanov Certificates for the 15-19 Crossing Knot Census",
+  "creators": [
+    {
+      "name": "Memarzanjany, Fereydoun",
+      "affiliation": "Department of Electrical Engineering, Colorado School of Mines"
+    }
+  ],
+  "description": "Independently dual-verified (zero-dependency Python and Node.js) mathematical proof certificates for 15-19 crossing prime knots in the Dunfield-Gong census: (1) Grlj's integral/Steenrod-square Khovanov invariant delta(K) = 1 across all 5,184 unit-Alexander knots (10,368 hands) plus 276 reference benchmark hands and canonical cube-circle ordering audit; (2) twisted Fox-Milnor / Herald-Kirk-Livingston topological non-sliceness and infinite-rank positive-cable independence for 12 knots with Delta_K(t) = (t^2 - t + 1)^2 (det = 9), non-doubly-slice and non-invertible certificates for 194 knots, and a 28-cover audit of the 7 remaining det(K) = 1 census knots; (3) explicit planar band-fission certificates for 12 newly certified 18-19 crossing ribbon knots; (4) homotopy-ribbon finite-quotient cyclicity certificates through group order 720 and M11 across all 5,184 unit-Alexander knots; and (5) F2 and F3 Khovanov cocycle witnesses certifying s = -1 on 0-framed antiparallel (1,1)-cables of four 13-17 crossing slice hub knots.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "knot concordance",
+    "slice-ribbon problem",
+    "Khovanov homology",
+    "Steenrod square",
+    "twisted Alexander polynomials",
+    "ribbon knots",
+    "formal verification",
+    "low-dimensional topology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2512.21825",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.13936",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.02249",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

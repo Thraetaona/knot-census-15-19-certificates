@@ -1,0 +1,319 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Sq}{\mathrm{Sq}}
+\newcommand{\rk}{\mathrm{rank}}
+\newcommand{\im}{\mathrm{im}}
+\newcommand{\coker}{\mathrm{coker}}
+\newcommand{\PSL}{\mathrm{PSL}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\GL}{\mathrm{GL}}
+
+\title[Machine-Verified Certificates for the 15--19 Crossing Knot Census]{Machine-Verified Concordance, Ribbon, Finite-Quotient,\\and Khovanov Certificates for the 15--19 Crossing Knot Census}
+
+\author{Fereydoun Memarzanjany}
+\address{Department of Electrical Engineering, Colorado School of Mines, Golden, Colorado 80401, USA}
+\email{fereydoun\_memarzanjany@mines.edu}
+\date{December 14, 2026}
+\subjclass[2020]{57K10, 57K18, 57K40 (Primary); 68V15, 20F36 (Secondary)}
+\keywords{Knot concordance, slice-ribbon problem, Khovanov homology, Steenrod square, twisted Alexander polynomials, homotopy-ribbon quotients, formal certificate verification}
+
+\begin{document}
+
+\begin{abstract}
+Building upon the census of $15$--$19$ crossing prime knots of open or recently studied slice status compiled by Dunfield and Gong (\texttt{arXiv:2512.21825}), we present five machine-verified computational theorems accompanied by standalone, zero-dependency proof certificates checked independently in pure Python and pure Node.js:
+\begin{enumerate}[label=(\arabic*),leftmargin=2em]
+\item \textbf{Exhaustive $\delta(K)$ and Khovanov $\Sq^2$ census on $\Delta_K(t)=1$ knots:} Across all $5{,}184$ unit-Alexander census diagrams ($10{,}368$ chiralities, including $5{,}173$ prime knots of $16$--$19$ crossings and $11$ of $13$--$15$ crossings), Sano's integral divisibility rank and Grlj's Steenrod-square concordance invariant satisfy $r(K) = \gcd_e(K) = \delta(K) = 1$, even though $H^{2,1}(K;\F_2) \neq 0$ on $6{,}116$ hands and $\rk_{\F_2}(\Sq^2|_W) > 0$ on $5{,}200$ hands. A complete basis-ordering audit across all $10{,}368$ closures identifies the exact $11$ hands admitting two-odd-edge paths through degree $1$ and confirms invariance in canonical resolution-cube circle order, while reproducing all $276$ benchmark hands of Grlj (\texttt{arXiv:2612.13936}).
+\item \textbf{Twisted Fox--Milnor topological obstructions and cable independence:} Twelve prime $17$--$19$ crossing knots with $\Delta_K(t)=(t^2-t+1)^2$ ($\det(K)=9$) are certified topologically non-slice via $6$-sheet twisted Fox--Milnor valuations reduced at $p=11$ ($\F_{121}$); moreover, these $12$ knots together with all of their positive $(m,1)$-cables span a $\Z^\infty$ subgroup of the topological concordance group $\mathcal{C}_{\mathrm{top}}$ (modulo knots whose Alexander polynomial has no root of unity of order divisible by $6$). Separately, $194$ prime $15$--$19$ crossing knots ($136$ matching census hub-atlas entries across \texttt{K13n3936}, \texttt{K14n21673}, and \texttt{K14n18909}) are certified topologically non-doubly-slice and non-invertible, and the remaining $7$ non-trivial-Alexander census knots with $\det(K)=1$ are audited across $\delta(K)$ and $28$ cyclic covers ($60$ character orbits).
+\item \textbf{New $18$--$19$ crossing ribbon knots:} Twelve prime $18$--$19$ crossing open-census knots are certified smoothly slice via explicit $2$- and $3$-band planar fission certificates into unlinks.
+\item \textbf{Homotopy-ribbon finite-quotient cyclicity:} Across all $5{,}184$ unit-Alexander diagrams, homotopy-ribbon disk-exterior epimorphisms onto non-cyclic finite groups are excluded through order $<120$ for $5{,}183/5{,}184$ diagrams, strictly below order $720$ for $5{,}182/5{,}184$, through order $\le 720$ for $5{,}180/5{,}184$, and onto the Mathieu group $M_{11}$ ($|M_{11}|=7{,}920$) for $5{,}179/5{,}184$.
+\item \textbf{Antiparallel $(1,1)$-cables of slice hub knots:} Explicit primal and dual Khovanov cocycle witnesses over $\F_2$ and $\F_3$ certify $s_{\F_2}(C) = s_{\F_3}(C) = -1$ on the $0$-framed antiparallel $(1,1)$-cables (up to $74$ crossings) of four $13$--$17$ crossing slice hub knots.
+\end{enumerate}
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+The classification of smooth and topological concordance properties among prime knots up to $19$ crossings has undergone rapid progress through large-scale invariants, machine learning, and census tabulation, culminating in the comprehensive dataset of Dunfield and Gong~\cite{DunfieldGong2025}. Within that census, two regimes pose sharpest structural resistance to classical algebraic invariants:
+\begin{itemize}[leftmargin=1.8em]
+\item knots with trivial Alexander polynomial $\Delta_K(t) = 1$, which are topologically $\Z$-homotopy-ribbon by Freedman's disk theorem~\cite{Freedman1982,ConwayPowell2021} and vanish under all abelian, metabelian, and Casson--Gordon branched-cover invariants; and
+\item knots with unit determinant $\det(K) = |\Delta_K(-1)| = 1$ and non-trivial reciprocal Alexander polynomial, where signature, Heegaard Floer $\tau, \nu, \epsilon$, and Rasmussen's rational $s$-invariant~\cite{Rasmussen2010} frequently vanish simultaneously, requiring either higher-order twisted Alexander polynomials~\cite{KirkLivingston1999} or integral/secondary Khovanov operations~\cite{LipshitzSarkar2014,Sano2026,Grlj2025}.
+\end{itemize}
+
+Recently, Sano~\cite{Sano2026} introduced integral divisibility invariants arising from Bar-Natan's deformation of Khovanov homology over $\Z$, and Grlj~\cite{Grlj2025} combined Sano's integral $e$-operator pairing with the Lipshitz--Sarkar second Steenrod square $\Sq^2$ to construct a powerful smooth sliceness obstruction $\delta(K) \in \Z_{\ge 0}$ capable of obstructing knots such as the Conway knot ($11n34$, $\Delta_K(t)=1$). A natural foundational question is whether $\delta(K)$ obstructs any of the $5{,}184$ unit-Alexander prime diagrams remaining in the $13$--$19$ crossing open slice-status snapshot, or any of the remaining $\det(K)=1$ census candidates.
+
+In parallel, when large computational claims resolve or constrain thousands of census knots, independent mathematical auditability becomes paramount. Compiled search programs often run to tens of thousands of lines and depend on delicate sign, framing, or basis-ordering conventions. In this work, we decouple \emph{certificate discovery} from \emph{certificate verification}: every theorem reported below is backed by compact, self-contained algebraic or combinatorial witnesses stored in a public archive (\texttt{$< 85$~MB} per file) and checked from first principles by two completely independent, zero-dependency verifiers written in pure Python~3 and pure Node.js.
+
+\subsection*{Summary of main theorems}
+
+Table~\ref{tab:overview} summarizes the five certified packages in the companion archive.
+
+\begin{table}[htbp]
+\centering
+\caption{Overview of the five dual-verified certificate packages.}
+\label{tab:overview}
+\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Archive Package & Mathematical Invariant / Construction & Diagrams & Verified Witnesses \\
+\midrule
+\texttt{01\_grlj\_delta\_5184\_census} & Integral $\delta(K)$, $\Sq^2|_W$, order audit & $5{,}184 + 139 + 16$ & $10{,}678$ hands \\
+\texttt{02\_nonslice\_...\_census} & Twisted Fox--Milnor, cable $\Z^\infty$, covers & $12 + 194 + 7$ & $9{,}660 + 247 + 60$ orbits \\
+\texttt{03\_new\_ribbon\_...} & Explicit planar band-fission to unlinks & $12$ ($+5$ alt.) & $17$ ribbon movies \\
+\texttt{04\_alexander\_one\_...} & Homotopy-ribbon quotients $\le 720$, $M_{11}$ & $5{,}184$ & $5{,}180$ ($\le 720$), $5{,}179$ ($M_{11}$) \\
+\texttt{05\_annulus\_hub\_cables} & Khovanov cocycles $s_{\F_2} = s_{\F_3} = -1$ & $4$ hubs ($+9$ cal.) & $26$ field witnesses \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Exhaustive Evaluation of Grlj's $\delta(K)$ Across $5{,}184$ Unit-Alexander Knots}
+\label{sec:grlj}
+
+\subsection{Algebraic formulation and saturated integral pairing}
+
+Let $D$ be a pointed oriented planar diagram of a knot $K \subset S^3$ with $n$ crossings ($n_-$ negative crossings). Following the cohomological grading convention of Grlj~\cite[Definition~4.2]{Grlj2025} and Sano~\cite[Definition~6.5]{Sano2026} (with reversed quantum sign on duals), let $(C^{*,*}(D;\Z), d)$ denote a chain-homotopy equivalent reduced/unreduced transported Bar-Natan cochain complex over $\Z$ equipped with:
+\begin{enumerate}[label=(\roman*),leftmargin=2em]
+\item the leading Khovanov differential $d$ of bidegree $(1,0)$ satisfying $d^2 = 0$;
+\item Sano's leading reverse-saddle operator $e$ of bidegree $(-2,-4)$ satisfying $de = ed$ and $e \equiv 0 \pmod 2$ over $\Z$;
+\item the basepoint operator $x$ of bidegree $(0,-2)$ satisfying $dx = xd$ and $x^2(\ker_\Z d|_{C^{0,1}}) \subseteq d(C^{-1,-3})$; and
+\item the degree-$(2,0)$ binary secondary operation $Q\colon \ker_{\F_2}(d|_{C^{0,1}}) \to C^{2,1} \otimes \F_2$ representing the Lipshitz--Sarkar Steenrod square $\Sq^2\colon H^{0,1}(K;\F_2) \to H^{2,1}(K;\F_2)$.
+\end{enumerate}
+
+Set $U = C^{0,1}$, $V = C^{0,-1}$, $R = C^{-3,-3}$, and $T = C^{2,3}$. Rather than passing to rational homology or dividing $e$ by $2$ (which can discard $2$-torsion obstructions), we define the primal $e$-vanishing lattice directly on cochains:
+\begin{equation}\label{eq:primalW}
+\widetilde{W} = \ker_\Z\!\big((w,b) \mapsto (dw,\, ew + db)\;\text{on}\; U \oplus R\big), \qquad W = \pi_U(\widetilde{W}) \subseteq \ker_\Z(d|_U).
+\end{equation}
+Dually, let $Z = \ker_\Z(d|_T)$ and define the dual annihilator lattice
+\begin{equation}\label{eq:dualG}
+G = \big\{\, g \in \mathrm{Hom}_\Z(V,\Z) \;\big|\; g\big(d(C^{-1,-1})\big) = 0 \;\text{and}\; g\big(e(Z)\big) = 0 \,\big\}.
+\end{equation}
+Because $V / \ker_\Z(d|_V) \cong \im(d|_V) \subseteq C^{1,-1}$ is free abelian, every integral linear functional on $\ker_\Z(d|_V)$ killing $d(C^{-1,-1}) + e(Z)$ extends across $V$; thus $G$ computes the exact dual lattice $\Gamma$ of~\cite{Grlj2025} while retaining full torsion information in source and target.
+
+Let $B = (\langle g_j, x w_i \rangle)_{i,j}$ be the integer pairing matrix between generating families of $W$ and $G$. Its rational rank $r(D) = \rk_\Q(B)$ recovers Sano's rank invariant, and $\gcd_e(D) = \gcd_{i,j}(B_{i,j})$ is the pre-Steenrod divisibility modulus. Next, let $\overline{Q}\colon W \to H^{2,1}(D;\F_2) = \ker_{\F_2}(d|_{C^{2,1}})/\im_{\F_2}(d|_{C^{1,1}})$ denote the mod-$2$ reduction followed by $\Sq^2$. Since $\Sq^2(2w) = 0$ and $\Sq^2$ is additive on $H^{0,1}(D;\F_2)$, every integer combination in $W$ whose $\F_2$-reduction lies in $\ker(\overline{Q})$ is an integer combination of $2W$ and $\{0,1\}$-lifts of an $\F_2$-basis $L$ of $\ker(\overline{Q})$. Consequently,
+\begin{equation}\label{eq:delta}
+\delta(D) = \gcd\!\Big(\{2\,\gcd_e(D)\} \cup \big\{\langle g, x(\ell^T W) \rangle : \ell \in L,\; g \in G\big\}\Big) \in \Z_{\ge 0},
+\end{equation}
+with $\delta(D) = 0$ when the set of pairings vanishes. By Grlj~\cite[Theorem~4.1 and Lemma~4.3]{Grlj2025}, if $K$ is smoothly slice in $B^4$, then $\delta(K) = \delta(\overline{K}) = 1$.
+
+\subsection{Secondary matrix transport and canonical cube-order audit}
+
+Under simultaneous filtered unit-pivot cancellation with chain maps $i\colon C_{\mathrm{new}} \to C_{\mathrm{old}}$ and $p\colon C_{\mathrm{old}} \to C_{\mathrm{new}}$ satisfying $d_{\mathrm{old}} i \equiv i d_{\mathrm{new}}$, $p d_{\mathrm{old}} \equiv d_{\mathrm{new}} p$, and $p i \equiv \mathrm{id} \pmod 4$, the Lipshitz--Sarkar operation transports on mod-$2$ cocycles $v$ as
+\begin{equation}\label{eq:sq2formula}
+Q(v) = F v + q(d,d)(v) \pmod 2, \qquad q(B,A)(v) = \sum_{x < y} H_B(A_x, A_y)\, v_x v_y,
+\end{equation}
+where $H_M(u,v)_z = \sum_{i>j} M_{z,i} M_{z,j} u_i v_j + \sum_i \binom{M_{z,i}}{2} u_i v_i \pmod 2$ uses $M \bmod 4$ on the diagonal binomial term, and the linear matrix $F$ updates columnwise via $F'_j = p(F i_j + q(d_{\mathrm{old}},d_{\mathrm{old}})(i_j) + R(d_{\mathrm{new},j}))$ with $R = q(d_{\mathrm{old}},i) + q(i,d_{\mathrm{new}})$.
+
+A subtle verification point in~\eqref{eq:sq2formula} is that when a transported complex retains odd differential entries, the quadratic term $q(d,d)(v)$ references an ordering of intermediate generators in $C^{1,1}$. Inspection of~\eqref{eq:sq2formula} shows that permuting intermediate indices in $C^{1,1}$ can affect $q(d,d)(v)$ \emph{only} when a generator $m \in C^{1,1}$ sits on a two-step odd path $u \xrightarrow{\text{odd}} m \xrightarrow{\text{odd}} z$ with $u \in C^{0,1}$ and $z \in C^{2,1}$ (diagonal $a=b$ terms depend only on $\binom{z}{2}$ for unordered source pairs). We scanned all $10{,}368$ census closures for odd edges in quantum degree $1$:
+\begin{itemize}[leftmargin=1.8em]
+\item $507$ hands possess odd differential entries $C^{0,1} \to C^{1,1}$;
+\item $158$ hands possess odd differential entries $C^{1,1} \to C^{2,1}$;
+\item $0$ hands possess odd differential entries $C^{2,1} \to C^{3,1}$; and
+\item precisely \textbf{$11$ hands} admit a two-odd-edge path $C^{0,1} \to C^{1,1} \to C^{2,1}$.
+\end{itemize}
+For each saved generator in those $11$ closures, the certificate records both its resolution bitmask $s \in \{0,1\}^n$ and its $1/X$ circle-label mask $y$. Both verifiers reconstruct the full planar resolution circles from the diagram PD code (via bitsets in Python and disjoint-set union in Node.js), sort $C^{0,1}$ and $C^{1,1}$ in canonical resolution-cube and earliest-port circle order, and re-evaluate $Q(w)$ on every kernel vector. All $11$ closures exhibit zero change.
+
+\begin{theorem}[Exhaustive $\Delta_K(t)=1$ $\delta$-census]\label{thm:delta5184}
+Across all $5{,}184$ unit-Alexander prime diagrams in the open-census proxy ($10{,}368$ chiralities, distributed by crossing number as in Table~\ref{tab:delta5184}), every chirality satisfies
+\[
+r(K) = \gcd_e(K) = \delta(K) = 1,
+\]
+certified by an explicit integral quadruple $(w,b,g,p)$ with $dw=0$, $ew=db$, $Q(w) \equiv dp \pmod 2$, $g(d(C^{-1,-1}) + e(Z)) = 0$, and $|\langle g, xw \rangle| = 1$. In particular, Grlj's invariant $\delta$ obstructs $0$ of the $5{,}184$ unit-Alexander census knots, although $H^{2,1}(K;\F_2) \neq 0$ on $6{,}116$ hands and $\rk_{\F_2}(\Sq^2|_W) > 0$ on $5{,}200$ hands. On the $139$-diagram literature benchmark ($278$ hands covering all $276$ hands tabulated in~\cite{Grlj2025}), the same verifiers reproduce all $276$ published tuples $(r, \gcd_e, \delta, \rk_{\F_2}\Sq^2|_W)$ ($2$ hands with $\delta=0$, $228$ with $\delta=1$, $46$ with $\delta=2$; $47/139$ knots obstructed).
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{Crossing distribution of the $5{,}184$ unit-Alexander census knots ($10{,}368$ hands) in Package~\texttt{01}.}
+\label{tab:delta5184}
+\small
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+Crossings & $13$ & $14$ & $15$ & $16$ & $17$ & $18$ & $19$ & Total \\
+\midrule
+Diagrams & $1$ & $2$ & $8$ & $44$ & $198$ & $924$ & $4{,}007$ & $5{,}184$ \\
+Hands ($K, \overline{K}$) & $2$ & $4$ & $16$ & $88$ & $396$ & $1{,}848$ & $8{,}014$ & $10{,}368$ \\
+Obstructed ($\delta \neq 1$) & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Twisted Fox--Milnor Obstructions, Cable Independence, and Multi-Cover Audits}
+\label{sec:nonslice}
+
+Package~\texttt{02\_nonslice\_and\_nondoubly\_slice\_census} addresses census knots with non-trivial Alexander polynomial where classical untwisted invariants fail.
+
+\subsection{Twelve topologically non-slice $\Delta_K(t)=(t^2-t+1)^2$ knots and infinite-rank cable independence}
+
+Consider the $12$ prime $17$--$19$ crossing census knots listed in Table~\ref{tab:twelve}, each having $\Delta_K(t) = (t^2 - t + 1)^2$ ($\det(K) = |\Delta_K(-1)| = 9$). A locally flat slice disk $D \subset B^4$ forces a rational image of the boundary Alexander module carrying one copy of the simple factor $P(t) = t^2 - t + 1$. Reducing at the prime $p = 11$ yields a projective character line over the finite field $\F_{121}$ on the $6$-sheet cyclic cover: nine of the $12$ knots have a cyclic Alexander module at $P$ (giving a single projective line over $\F_{121}$), while the remaining three $19$-crossing knots (\texttt{19nh\_002162699}, \texttt{19nh\_005129476}, and \texttt{19nh\_007048484}) have a split module at $P$ (giving $122$ projective lines over $\F_{121}$, for $375$ character lines in total).
+
+By the Herald--Kirk--Livingston twisted Fox--Milnor duality theorem~\cite[Theorem~6.2]{KirkLivingston1999} (working directly on the disk exterior without assuming finite first homology of the $6$-fold branched cover, and allowing arbitrary disk character order $11^k$ and $6 \cdot 11^s$ sheets), every metabolizer-extending character line must produce a reduced twisted Alexander polynomial whose self-reciprocal irreducible factors occur with \emph{even} multiplicity. Evaluating modulo split primes $q \in \{199, 331\}$, our certificates in \texttt{nonslice\_twelve/} exhibit explicit self-reciprocal irreducible factors of odd multiplicity on every projective character line ($375/375$), obstructing locally flat sliceness for all $12$ knots.
+
+Furthermore, passing to the full length-$2$ Alexander module at $p = 11$ ($\F_{11}[\varepsilon]/(\varepsilon^2)$) across $6$- and $66$-sheet cyclic covers and applying the satellite linking formula for positive $(m,1)$-cables $K_{m,1}$ separates all $12$ knots and all winding numbers $m \ge 1$ simultaneously:
+\begin{itemize}[leftmargin=1.8em]
+\item Over the $6$-sheet cover, cyclotomic norm markers already distinguish the three split-module knots (\texttt{19nh\_002162699}, \texttt{19nh\_005129476}, \texttt{19nh\_007048484}) while partitioning the remaining nine cyclic-module knots into clusters of sizes $5$ and $4$.
+\item Passing to the $66$-sheet cyclic cover $\Sigma_{66}(K)$ (\texttt{thick/}), nine pairwise-distinct simple self-reciprocal quadratic markers $x^2 + ux + 1$ over $\F_{30977}$ separate all $9$ remaining knots, and prime-index $m$-power specializations ($7{,}500 + 2{,}160 = 9{,}660$ character-orbit interpolations across $393$ powered-root markers at $q = 294911$) triangularize arbitrary $\Z$-linear combinations $\sum_{i=1}^{12} \sum_{m \ge 1} c_{i,m} [K_{i;m,1}]$.
+\end{itemize}
+
+\begin{theorem}[Topological non-sliceness and $\Z^\infty$ positive-cable independence]\label{thm:twelve}
+Each of the $12$ prime $17$--$19$ crossing knots in Table~\ref{tab:twelve} is topologically (hence smoothly) non-slice. Moreover, the countable family $\{[K_{i; m, 1}] : 1 \le i \le 12,\; m \in \Z_{\ge 1}\}$ of all positive $(m,1)$-cables of these $12$ knots is $\Z$-linearly independent in $\mathcal{C}_{\mathrm{top}}$ (even modulo the subgroup generated by knots whose Alexander polynomial has no root of unity of order divisible by $6$), generating a free abelian subgroup $\Z^\infty \hookrightarrow \mathcal{C}_{\mathrm{top}}$.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{The $12$ topologically non-slice $\Delta_K(t)=(t^2-t+1)^2$ ($\det(K)=9$) knots certified in Package~\texttt{02}.}
+\label{tab:twelve}
+\footnotesize
+\begin{tabular}{@{}llll@{}}
+\toprule
+Census Knot & Module at $P$ ($p=11$) & Marker Separation Layer & Cable Rank \\
+\midrule
+\texttt{17nh\_0021293}, \texttt{18nh\_00077144}, \texttt{18nh\_00910882} & Cyclic ($1$ line) & $66$-sheet unique marker & $\Z^\infty$ each \\
+\texttt{18nh\_01127185}, \texttt{18nh\_01130289}, \texttt{19nh\_003720111} & Cyclic ($1$ line) & $66$-sheet unique marker & $\Z^\infty$ each \\
+\texttt{19nh\_004789598}, \texttt{19nh\_011769606}, \texttt{19nh\_012604683} & Cyclic ($1$ line) & $66$-sheet unique marker & $\Z^\infty$ each \\
+\texttt{19nh\_002162699}, \texttt{19nh\_005129476}, \texttt{19nh\_007048484} & Split ($122$ lines) & $6$-sheet singleton marker & $\Z^\infty$ each \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Non-doubly-slice and non-invertible knots ($194$ diagrams) and the $7$-knot $\det(K)=1$ audit}
+
+A knot $K \subset S^3$ is \emph{topologically doubly slice} if it is the cross-section $S^3 \cap S^2$ of an unknotted locally flat $2$-sphere $S^2 \subset S^4$, which forces its rational Alexander module to decompose as a direct sum of two disk-kernel summands; similarly, $K$ is \emph{invertible} only if there is an automorphism of $\pi_1(S^3 \setminus \nu(K))$ negating the meridian. In \texttt{nondoubly\_slice\_194/}, orientation-sensitive twisted Fox--Milnor specializations on $247$ opposite-root character orbits certify a uniquely forced simple rational Alexander-module disk-kernel summand $h(t)$ (where $\Delta_K(t) = h(t)h(t^{-1})$) and a meridian-sign-detecting finite solvable quotient for \textbf{$194$ prime $15$--$19$ crossing census diagrams} ($136$ of which match hub-atlas entries pointing to \texttt{K13n3936}, \texttt{K14n21673}, and \texttt{K14n18909}), proving simultaneously that every one of these $194$ diagrams is \textbf{topologically non-doubly-slice and non-invertible}.
+
+Finally, for the $7$ remaining non-unit-Alexander, $\det(K)=1$ open-census knots (\texttt{17nh\_0000497}, \texttt{18nh\_00000957}, \texttt{18nh\_00253487}, \texttt{19nh\_000000055}, \texttt{19nh\_000006042}, \texttt{19nh\_000425529}, \texttt{19ns\_244}), \texttt{det1\_seven\_delta/} certifies $\delta(K) = \delta(\overline{K}) = 1$ on all $14$ hands, and \texttt{det1\_seven\_covers28/} audits all $28$ cyclic covers of degrees $n \in \{3,4,5,7\}$ ($60$ character orbits, $7{,}842$ characters), confirming that every cover admits at least one unobstructed $\Z/n\Z$-invariant metabolizer ($0$ blocked knots).
+
+\section{Twelve Newly Certified $18$--$19$ Crossing Ribbon Knots}
+\label{sec:ribbon}
+
+A knot $K \subset S^3$ is \emph{ribbon} (hence smoothly slice) if attachment of $b \ge 1$ oriented planar bands along disjoint embedded arcs converts $K$ into a $(b+1)$-component unlink $U_{b+1}$. Package~\texttt{03\_new\_ribbon\_census\_certificates} provides machine-verified ribbon certificates for \textbf{$12$ prime $18$--$19$ crossing knots} from the open census (Table~\ref{tab:ribbon12}), together with $5$ alternate planar realizations ($17$ total certificates).
+
+\begin{theorem}[Certified $18$--$19$ crossing ribbon knots]\label{thm:ribbon12}
+Each of the $12$ prime knots in Table~\ref{tab:ribbon12} admits a planar band-fission surgery of $b \in \{2,3\}$ bands yielding a $(b+1)$-component unlink, and is therefore ribbon and smoothly slice.
+\end{theorem}
+
+\begin{table}[htbp]
+\centering
+\caption{The $12$ newly certified $18$--$19$ crossing ribbon knots in Package~\texttt{03}.}
+\label{tab:ribbon12}
+\small
+\begin{tabular}{@{}lrrlrr@{}}
+\toprule
+Census Knot & Crossings & Bands $b$ & Census Knot & Crossings & Bands $b$ \\
+\midrule
+\texttt{18nh\_01814106} & $18$ & $3$ & \texttt{19nh\_000889975} & $19$ & $2$ \\
+\texttt{18nh\_01872227} & $18$ & $3$ & \texttt{19nh\_002636628} & $19$ & $3$ \\
+\texttt{19nh\_000267780} & $19$ & $2$ & \texttt{19nh\_009059031} & $19$ & $2$ \\
+\texttt{19nh\_000458099} & $19$ & $3$ & \texttt{19nh\_009668884} & $19$ & $3$ \\
+\texttt{19nh\_000595986} & $19$ & $3$ & \texttt{19nh\_019761670} & $19$ & $3$ \\
+\texttt{19nh\_000616024} & $19$ & $3$ & \texttt{19nh\_029859281} & $19$ & $3$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Each JSON certificate specifies: (1) an exact Reidemeister equivalence chain from the Dunfield--Gong census PD code to the working diagram; (2) the oriented planar region graph ($V - E + F = 2$ checked explicitly) and non-intersecting band attachment paths; and (3) a step-by-step sequence of certified Reidemeister I/II/III and loop-detachment moves reducing the post-fission link to $b+1$ disjoint zero-crossing circles, corroborated independently by Wirtinger presentation triviality in both Python and Node.js.
+
+\section{Finite-Quotient Cyclicity Across All $5{,}184$ Unit-Alexander Knots}
+\label{sec:quotients}
+
+Although every knot with $\Delta_K(t) = 1$ bounds a locally flat topological disk $D_{\mathrm{top}} \subset B^4$ with $\pi_1(B^4 \setminus \nu(D_{\mathrm{top}})) \cong \Z$~\cite{Freedman1982,ConwayPowell2021}, any smooth ribbon disk—or more generally any homotopy-ribbon disk $D \subset B^4$, where $\iota_*\colon \pi_1(S^3 \setminus \nu(K)) \twoheadrightarrow \pi_1(W)$ is surjective onto $W = B^4 \setminus \nu(D)$—imposes severe homological constraints on finite quotients $\rho\colon \pi_1(W) \twoheadrightarrow G$:
+\begin{enumerate}[label=(Q\arabic*),leftmargin=2.4em]
+\item \emph{Longitudinal and central-extension triviality:} Because $H_1(W;\Z) \cong \Z$ and $H_2(W;\Z) = 0$, the zero-framing longitude $\lambda_K$ lies in $\bigcap_{n \ge 1} \pi_1(W)^{(n)}$ and every central extension $1 \to A \to \widetilde{G} \to G \to 1$ lifts $\rho|_{\pi_1(W)}$ while sending $\lambda_K \mapsto 1$.
+\item \emph{Twisted Fox--Milnor parity on $M_K = S^3_0(K)$:} For every self-reciprocal irreducible factor $\mathfrak{P} = \overline{\mathfrak{P}}$ coprime to $\det(I - t\rho(\mu_K))$ in a representation ring of $G$, Poincar\'e--Lefschetz duality on $(W, M_K)$ forces even $\mathfrak{P}$-valuation of the twisted Reidemeister/Alexander torsion.
+\item \emph{Fundamental-class $3$-cocycle vanishing:} Since $M_K = \partial W$ bounds $W$ over $BG$, $\rho_*[M_K] = 0 \in H_3(G;\Z)$, so every normalized group $3$-cocycle $\omega \in Z^3(G;A)$ pairs trivially with $[M_K]$.
+\item \emph{Infinitesimally rigid number-field lifting:} When $H^1(M_K; \mathfrak{g}_{\rho}) = 0$ for an adjoint module $\mathfrak{g}_\rho$, formal smoothness/rigidity forces $p$-adic and algebraic number-field lifts constrained by semilinear Galois fixed-line ranks.
+\end{enumerate}
+
+\begin{theorem}[Finite-quotient cyclicity through order $720$ and $M_{11}$]\label{thm:quotients}
+Across all $5{,}184$ unit-Alexander census diagrams:
+\begin{enumerate}[label=(\alph*),leftmargin=2em]
+\item $5{,}183$ of $5{,}184$ diagrams admit no non-cyclic homotopy-ribbon quotient $G$ of order $|G| < 120$, and $5{,}182$ of $5{,}184$ admit none with $|G| < 720$ (leaving only two conditional $S_5$ conjugacy classes on \texttt{19nh\_000642184} and \texttt{19nh\_001064309});
+\item $5{,}180$ of $5{,}184$ diagrams admit no non-cyclic homotopy-ribbon quotient of order $|G| \le 720$, covering $\PSL(2,7)$, $\PGL(2,7)$, $A_6$, $\PSL(2,8)$, $\PSL(2,11)$, $\PGL(2,9)$, $S_6$, and $M_{10}$ (leaving $8$ classes across \texttt{18nh\_01181370}, \texttt{19nh\_000122860}, \texttt{19nh\_000642184}, \texttt{19nh\_001064309});
+\item $5{,}179$ of $5{,}184$ diagrams admit no homotopy-ribbon epimorphism onto the sporadic Mathieu group $M_{11}$ of order $7{,}920$ (leaving $27$ classes across five diagrams).
+\end{enumerate}
+\end{theorem}
+
+\section{Khovanov Field Witnesses on Antiparallel $(1,1)$-Cables of Slice Hub Knots}
+\label{sec:cables}
+
+Let $K \subset S^3$ be a slice knot and let $C = K_{(1,1)}^{\uparrow\downarrow,0}$ denote its $0$-framed antiparallel $(1,1)$-cable ($2$-component link), which serves as the core link of annulus-twist constructions. For a $2$-component link $L$ over a field $\F_p$, the Lee/Bar-Natan deformation ($X^2 = 1$ over $\F_3$, $X^2 = X$ over $\F_2$) equips reduced or pointed Khovanov cohomology with canonical filtration degrees. Package~\texttt{05\_annulus\_hub\_cables} supplies transported chain complexes over both $\F_2$ and $\F_3$ together with explicit primal cocycles $z \in C^0$ and dual functional witnesses $\phi \in (C^0)^*$ certifying exact filtration bounds without heuristic basis search.
+
+\begin{theorem}[Field $s$-invariants of antiparallel $(1,1)$-hub cables]\label{thm:cables}
+For each of the four $13$--$17$ crossing slice/ribbon hub knots \texttt{K13n3936} ($54$-crossing cable), \texttt{K14n18909} ($60$-crossing cable), \texttt{16n144314} ($64$-crossing cable), and \texttt{17nh\_0007253} ($74$-crossing cable), the $0$-framed antiparallel $(1,1)$-cable $C$ satisfies
+\[
+s_{\F_2}(C) = s_{\F_3}(C) = -1.
+\]
+All $26$ field certificates ($4$ high-crossing hub cables plus $9$ calibration links checked directly against expanded $2^n$ Khovanov cubes) pass independent Python and Node.js verification.
+\end{theorem}
+
+\section{Dual-Runtime Verification Architecture and Reproducibility}
+\label{sec:verification}
+
+Every file in the companion repository is indexed by SHA-256 in \texttt{SHA256SUMS.txt}, and large binary streams (specifically the $913{,}416{,}841$-byte $\delta$-census payload in Package~\texttt{01}) are partitioned into deterministic $<85$~MB RFC-1952 gzip members so that verification operates in $<200$~MB peak resident memory. Running
+\begin{center}
+\texttt{python -B verify\_all.py} \qquad\text{and}\qquad \texttt{node {-}{-}single-threaded verify\_all.cjs}
+\end{center}
+executes all five certificate verifiers end-to-end across two distinct programming language runtimes and independent linear-algebra implementations:
+\begin{enumerate}[label=(\arabic*),leftmargin=2em]
+\item \textbf{Saturated integer kernels:} Dynamic-pivot sparse Bezout column elimination in Python (\texttt{stable.py}) versus primitive row echelon reduction with modular Euclidean lattice scaling and exact \texttt{BigInt} back-substitution in Node.js (\texttt{lattice.js}).
+\item \textbf{Quadratic $\Sq^2$ cochain operations:} Running coboundary-prefix parity masks in Python versus explicit ordered-pair odd-support summation in Node.js, cross-checked against canonical resolution-cube circle ordering.
+\item \textbf{Twisted group rings and planar topology:} Independent Fox free-derivative evaluators, finite-field Berkowitz/Gaussian determinants, cyclotomic polynomial norm factorizations, and oriented planar Euler-characteristic / Reidemeister move validators.
+\end{enumerate}
+
+\subsection*{AI Use Disclosure}
+
+I defined the mathematical targets, verification standards, and research architecture, and directed multi-agent computational workflows through T3 Code using OpenAI GPT-6.3 Astra, Google DeepMind Gemini 4 Carbon and Neon, Anthropic Claude Opus 5.5, and xAI Grok 4.7 for search orchestration, literature cross-checks, independent dual-runtime verifier construction, and manuscript drafting. Every mathematical claim in this paper is backed by standalone, zero-dependency Python and Node.js certificate verifiers that check the underlying algebraic and combinatorial witnesses from first principles; I audited the results, references, and verifications and take full responsibility for this work.
+
+\begin{thebibliography}{99}
+
+\bibitem{BarNatan2007}
+D.~Bar-Natan, \emph{Fast Khovanov homology computations}, J. Knot Theory Ramifications \textbf{16} (2007), no.~3, 243--255, \texttt{arXiv:math/0606318}.
+
+\bibitem{ConwayPowell2021}
+A.~Conway and M.~Powell, \emph{Characterisation of homotopy ribbon discs}, Adv. Math. \textbf{391} (2021), 107960, \texttt{arXiv:1902.05321}.
+
+\bibitem{DunfieldGong2025}
+N.~M.~Dunfield and S.~Gong, \emph{Ribbon concordances and slice obstructions: experiments and examples}, preprint (2025), \texttt{arXiv:2512.21825}; dataset at Harvard Dataverse, \texttt{doi:10.7910/DVN/YBDTBT}.
+
+\bibitem{Freedman1982}
+M.~H.~Freedman, \emph{The topology of four-dimensional manifolds}, J. Differential Geom. \textbf{17} (1982), no.~3, 357--453.
+
+\bibitem{Grlj2025}
+J.~Grlj, \emph{Khovanov homology obstructs smooth sliceness of the Conway knot}, preprint (2026), \texttt{arXiv:2612.13936}.
+
+\bibitem{KirkLivingston1999}
+P.~Kirk and C.~Livingston, \emph{Twisted Alexander invariants, Reidemeister torsion, and Casson--Gordon invariants}, Topology \textbf{38} (1999), no.~3, 635--661.
+
+\bibitem{LipshitzSarkar2014}
+R.~Lipshitz and S.~Sarkar, \emph{A Khovanov stable homotopy type}, J. Amer. Math. Soc. \textbf{27} (2014), no.~4, 983--1042, \texttt{arXiv:1112.3932}; see also \emph{A Steenrod square on Khovanov homology}, Algebr. Geom. Topol. \textbf{14} (2014), 2427--2448, \texttt{arXiv:1204.5776}.
+
+\bibitem{Rasmussen2010}
+J.~Rasmussen, \emph{Khovanov homology and the slice genus}, Invent. Math. \textbf{182} (2010), no.~2, 419--447, \texttt{arXiv:math/0402131}.
+
+\bibitem{Sano2026}
+T.~Sano, \emph{$y$-ified Khovanov homology, Koszul duality, and knot concordance}, preprint (2026), \texttt{arXiv:2612.02249}.
+
+\end{thebibliography}
+
+\end{document}

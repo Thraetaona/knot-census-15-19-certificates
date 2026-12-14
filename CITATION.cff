@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these proof certificates or verification suites in academic work, please cite this dataset and companion manuscript."
+title: "Machine-Verified Concordance, Ribbon, Finite-Quotient, and Khovanov Certificates for the 15-19 Crossing Knot Census"
+type: dataset
+authors:
+  - family-names: "Memarzanjany"
+    given-names: "Fereydoun"
+    affiliation: "Department of Electrical Engineering, Colorado School of Mines"
+    email: "fereydoun_memarzanjany@mines.edu"
+date-released: "2026-12-14"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - knot concordance
+  - slice-ribbon knots
+  - Khovanov homology
+  - Steenrod square
+  - twisted Fox-Milnor obstructions
+  - homotopy-ribbon quotients

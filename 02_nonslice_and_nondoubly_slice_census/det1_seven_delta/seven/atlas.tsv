@@ -1,0 +1,8 @@
+name	crossings	role	r_K	gcd_e_K	delta_K	target_K	rank_sq_w_K	r_mirror	gcd_e_mirror	delta_mirror	target_mirror	rank_sq_w_mirror	smooth_obstruction
+17nh_0000497	17	seven	1	1	1	1	1	1	1	1	5	1	0
+18nh_00000957	18	seven	1	1	1	1	1	1	1	1	7	1	0
+18nh_00253487	18	seven	1	1	1	3	0	1	1	1	6	1	0
+19nh_000000055	19	seven	1	1	1	4	1	1	1	1	0	0	0
+19nh_000006042	19	seven	1	1	1	1	1	1	1	1	11	1	0
+19nh_000425529	19	seven	1	1	1	5	1	1	1	1	8	0	0
+19ns_244	19	seven	1	1	1	10	1	1	1	1	1	1	0
