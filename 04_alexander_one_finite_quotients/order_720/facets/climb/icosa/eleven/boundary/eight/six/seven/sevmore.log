@@ -1,0 +1,62 @@
+control 16n424914 8
+control 18nh_01814106 16
+control 18nh_01872227 23
+control 19nh_000267780 25
+control 19nh_000458099 30
+control 19nh_000595986 36
+control 19nh_000616024 40
+control 19nh_000889975 43
+control 19nh_002636628 51
+control 19nh_009059031 54
+control 19nh_009668884 62
+control 19nh_019761670 66
+control 19nh_029859281 72
+control 19nh_051162051 80
+control K11a58 88
+control K12a990 96
+control K15n165174 102
+control K6a3 108
+control K8a16 110
+control K8n1 118
+control mxcap_00000 126
+control mxcap_00001 134
+control mxcap_00002 142
+control mxcap_00003 150
+control mxcap_00004 158
+control mxcap_00005 166
+control trefoil 174
+DONE control Counter({'total': 174, 'live': 174, (29, 7, 'pass'): 170, (103, 7, 'pass'): 170, (257, 7, 'pass'): 170, (1019, 7, 'pass'): 170, (13, 7, 'pass'): 160, (7, 3, 'pass'): 141, (7, 4, 'pass'): 136, (7, 6, 'pass'): 109, (7, 5, 'pass'): 101, (7, 7, 'pass'): 98, (7, 7, 'skip'): 76, (7, 5, 'skip'): 73, (7, 6, 'skip'): 65, (7, 4, 'skip'): 38, (7, 3, 'skip'): 33, (13, 7, 'skip'): 14, (29, 7, 'skip'): 4, (103, 7, 'skip'): 4, (257, 7, 'skip'): 4, (1019, 7, 'skip'): 4})
+DONE delta Counter({'total': 381, (7, 3, 'prime'): 264, (7, 3, 'pass'): 109, (7, 4, 'prime'): 58, (7, 4, 'pass'): 54, (7, 5, 'skip'): 33, (7, 7, 'skip'): 25, (7, 6, 'skip'): 21, (7, 5, 'prime'): 21, 'live': 20, (13, 7, 'skip'): 15, (29, 7, 'skip'): 15, (103, 7, 'skip'): 15, (257, 7, 'skip'): 15, (1019, 7, 'skip'): 15, (7, 6, 'prime'): 10, (7, 3, 'skip'): 8, (13, 7, 'prime'): 8, (7, 6, 'pass'): 7, (13, 7, 'pass'): 5, (29, 7, 'pass'): 5, (103, 7, 'pass'): 5, (257, 7, 'pass'): 5, (1019, 7, 'pass'): 5, (7, 5, 'pass'): 5, (7, 4, 'skip'): 5, (7, 7, 'pass'): 3})
+controls 16n424914 148
+controls 18nh_01814106 180
+controls 18nh_01872227 195
+controls 19nh_000267780 198
+controls 19nh_000458099 206
+controls 19nh_000595986 217
+controls 19nh_000616024 223
+controls 19nh_000889975 234
+controls 19nh_002636628 260
+controls 19nh_009059031 266
+controls 19nh_009668884 288
+controls 19nh_019761670 293
+controls 19nh_029859281 301
+controls 19nh_051162051 413
+controls K11a58 429
+controls K12a990 528
+controls K15n165174 539
+controls K6a3 547
+controls K8a16 552
+controls K8n1 563
+controls mxcap_00000 743
+controls mxcap_00001 850
+controls mxcap_00002 1044
+controls mxcap_00003 1189
+controls mxcap_00004 6633
+controls mxcap_00005 6806
+controls trefoil 6815
+DONE controls Counter({'total': 6815, 'live': 6815, (29, 7, 'pass'): 6809, (103, 7, 'pass'): 6809, (257, 7, 'pass'): 6809, (1019, 7, 'pass'): 6809, (7, 4, 'pass'): 6152, (13, 7, 'pass'): 6109, (7, 3, 'pass'): 5932, (7, 6, 'pass'): 5660, (7, 5, 'pass'): 4971, (7, 7, 'skip'): 3971, (7, 7, 'pass'): 2844, (7, 5, 'skip'): 1844, (7, 6, 'skip'): 1155, (7, 3, 'skip'): 883, (13, 7, 'skip'): 706, (7, 4, 'skip'): 663, (29, 7, 'skip'): 6, (103, 7, 'skip'): 6, (257, 7, 'skip'): 6, (1019, 7, 'skip'): 6})
+
+real	3m15.616s
+user	3m12.607s
+sys	0m2.576s
+RUN_DONE

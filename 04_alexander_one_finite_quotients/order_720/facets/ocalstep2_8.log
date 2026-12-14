@@ -1,0 +1,9 @@
+TEST sixstep.3.241.1 3049 Counter({(1, 'pass'): 3309, 'maps': 3309, (0, 'pass'): 3297, (0, 'skip'): 12}) 093065d6784cef76b618a8d947e60137f05b8a85b2a384855886e04d9b945dd5
+TEST sixstep.3.17.1 3049 Counter({(1, 'pass'): 3309, 'maps': 3309, (0, 'pass'): 3297, (0, 'skip'): 12}) a3790012aa50cbc745a57ab53298916189f64ad0ea3e2e58d3d1e04d88f562c3
+TEST sixstep.3.23.1 3049 Counter({(1, 'pass'): 3309, 'maps': 3309, (0, 'pass'): 3297, (0, 'skip'): 12}) 9f269e6372ea41d6c2945f081a491193345674fa36e0ea1d62c881ca1e400376
+TEST sixstep.3.29.1 3049 Counter({(1, 'pass'): 3309, 'maps': 3309, (0, 'pass'): 3297, (0, 'skip'): 12}) 2d3b43ad019494b0725caed4a8570664b4bf3628c9ff50673e7127f82d38bcfa
+
+real	6m41.674s
+user	3m19.757s
+sys	0m3.902s
+RUN_DONE

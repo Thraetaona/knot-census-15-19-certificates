@@ -1,0 +1,49 @@
+CHECK 8 11 det 5
+delta.m8.11 Counter({'knots': 200})
+delta.m8.11 Counter({'knots': 400, 'pass': 8, 'prime': 2})
+delta.m8.11 Counter({'knots': 600, 'pass': 8, 'prime': 2})
+delta.m8.11 Counter({'knots': 800, 'pass': 8, 'prime': 2})
+delta.m8.11 Counter({'knots': 1000, 'pass': 8, 'prime': 2})
+delta.m8.11 Counter({'knots': 1200, 'pass': 12, 'prime': 2})
+delta.m8.11 Counter({'knots': 1400, 'pass': 20, 'prime': 6})
+delta.m8.11 Counter({'knots': 1600, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 1800, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 2000, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 2200, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 2400, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 2600, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 2800, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 3000, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 3200, 'pass': 24, 'prime': 6})
+delta.m8.11 Counter({'knots': 3400, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 3600, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 3800, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 4000, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 4200, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 4400, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 4600, 'pass': 26, 'prime': 6})
+delta.m8.11 Counter({'knots': 4800, 'pass': 26, 'prime': 8})
+delta.m8.11 Counter({'knots': 5000, 'pass': 26, 'prime': 8})
+END delta.m8.11 Counter({'knots': 5184, 'pass': 26, 'prime': 8})
+
+real	0m1.068s
+user	0m0.367s
+sys	0m0.060s
+8 Counter({'diagrams': 400, 'minors': 2})
+8 Counter({'diagrams': 800, 'minors': 2})
+8 Counter({'diagrams': 1200, 'minors': 2})
+8 Counter({'diagrams': 1600, 'minors': 6})
+8 Counter({'diagrams': 2000, 'minors': 6})
+8 Counter({'diagrams': 2400, 'minors': 6})
+8 Counter({'diagrams': 2800, 'minors': 6})
+8 Counter({'diagrams': 3200, 'minors': 6})
+8 Counter({'diagrams': 3600, 'minors': 6})
+8 Counter({'diagrams': 4000, 'minors': 6})
+8 Counter({'diagrams': 4400, 'minors': 6})
+8 Counter({'diagrams': 4800, 'minors': 8})
+DONE 8 Counter({'diagrams': 5184, 'minors': 8})
+
+real	0m1.162s
+user	0m0.407s
+sys	0m0.067s
+RUN_DONE

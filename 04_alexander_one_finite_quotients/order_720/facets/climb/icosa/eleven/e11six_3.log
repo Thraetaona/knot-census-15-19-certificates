@@ -1,0 +1,49 @@
+CHECK 6 11 det 4
+delta.m6.11 Counter({'knots': 200, 'prime': 6, 'pass': 4})
+delta.m6.11 Counter({'knots': 400, 'pass': 14, 'prime': 6})
+delta.m6.11 Counter({'knots': 600, 'pass': 18, 'prime': 10})
+delta.m6.11 Counter({'knots': 800, 'pass': 18, 'prime': 10})
+delta.m6.11 Counter({'knots': 1000, 'pass': 18, 'prime': 12})
+delta.m6.11 Counter({'knots': 1200, 'pass': 24, 'prime': 14})
+delta.m6.11 Counter({'knots': 1400, 'pass': 38, 'prime': 16})
+delta.m6.11 Counter({'knots': 1600, 'pass': 42, 'prime': 18})
+delta.m6.11 Counter({'knots': 1800, 'pass': 44, 'prime': 18})
+delta.m6.11 Counter({'knots': 2000, 'pass': 46, 'prime': 20})
+delta.m6.11 Counter({'knots': 2200, 'pass': 46, 'prime': 24})
+delta.m6.11 Counter({'knots': 2400, 'pass': 48, 'prime': 24})
+delta.m6.11 Counter({'knots': 2600, 'pass': 52, 'prime': 26})
+delta.m6.11 Counter({'knots': 2800, 'pass': 52, 'prime': 30})
+delta.m6.11 Counter({'knots': 3000, 'pass': 52, 'prime': 30})
+delta.m6.11 Counter({'knots': 3200, 'pass': 52, 'prime': 34})
+delta.m6.11 Counter({'knots': 3400, 'pass': 54, 'prime': 34})
+delta.m6.11 Counter({'knots': 3600, 'pass': 54, 'prime': 34})
+delta.m6.11 Counter({'knots': 3800, 'pass': 54, 'prime': 34})
+delta.m6.11 Counter({'knots': 4000, 'pass': 54, 'prime': 38})
+delta.m6.11 Counter({'knots': 4200, 'pass': 54, 'prime': 40})
+delta.m6.11 Counter({'knots': 4400, 'pass': 54, 'prime': 42})
+delta.m6.11 Counter({'knots': 4600, 'pass': 54, 'prime': 44})
+delta.m6.11 Counter({'knots': 4800, 'pass': 58, 'prime': 46})
+delta.m6.11 Counter({'knots': 5000, 'pass': 58, 'prime': 48})
+END delta.m6.11 Counter({'knots': 5184, 'pass': 58, 'prime': 52})
+
+real	0m1.224s
+user	0m0.439s
+sys	0m0.065s
+6 Counter({'diagrams': 400, 'minors': 6})
+6 Counter({'diagrams': 800, 'minors': 10})
+6 Counter({'diagrams': 1200, 'minors': 14})
+6 Counter({'diagrams': 1600, 'minors': 18})
+6 Counter({'diagrams': 2000, 'minors': 20})
+6 Counter({'diagrams': 2400, 'minors': 24})
+6 Counter({'diagrams': 2800, 'minors': 30})
+6 Counter({'diagrams': 3200, 'minors': 34})
+6 Counter({'diagrams': 3600, 'minors': 34})
+6 Counter({'diagrams': 4000, 'minors': 38})
+6 Counter({'diagrams': 4400, 'minors': 42})
+6 Counter({'diagrams': 4800, 'minors': 46})
+DONE 6 Counter({'diagrams': 5184, 'minors': 52})
+
+real	0m1.503s
+user	0m0.550s
+sys	0m0.079s
+RUN_DONE

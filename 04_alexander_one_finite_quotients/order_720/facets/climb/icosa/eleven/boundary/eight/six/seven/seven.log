@@ -1,0 +1,25 @@
+
+real	0m0.299s
+user	0m0.283s
+sys	0m0.004s
+
+real	0m0.469s
+user	0m0.444s
+sys	0m0.012s
+    27 controls.dual
+    27 controls.in
+  6869 controls.rep
+  6923 total
+
+real	1m7.300s
+user	1m1.693s
+sys	0m0.235s
+
+real	2m5.630s
+user	1m54.992s
+sys	0m0.251s
+   5184 delta.dual
+   5184 delta.in
+  42991 delta.rep
+  53359 total
+RUN_DONE

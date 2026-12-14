@@ -1,0 +1,32 @@
+TEST sixstep.1.241.0 7 Counter({'maps': 16, (1, 'pass'): 12, (0, 'skip'): 12, (0, 'pass'): 4, (1, 'prime'): 4, 'ex': 4}) 37f9fd9f9b0951f65851157402e7b82418418972ad66a8933a48170ebf53d502
+TEST sixstep.2.241.0 5 Counter({'maps': 15, (2, 'pass'): 13, (3, 'pass'): 12, (0, 'skip'): 8, (1, 'skip'): 8, (0, 'pass'): 6, (1, 'pass'): 6, (3, 'prime'): 3, 'ex': 3, (2, 'prime'): 2, (0, 'prime'): 1, (1, 'prime'): 1}) 3eceba679c2c2da736fae0e7d0ee4ab985cd04c5a4a050718ed7af2a5a09505a
+TEST sixstep.3.241.0 19 Counter({'maps': 46, (1, 'pass'): 38, (0, 'skip'): 30, 'ex': 12, (0, 'pass'): 12, (1, 'prime'): 8, (0, 'prime'): 4}) d7effd0954f40620a36ec3ddb5c76c27f0052d8681e7166dd6c1c4fca1eb1793
+TEST sixstep.1.7.0 7 Counter({'maps': 16, (0, 'skip'): 12, (1, 'prime'): 10, 'ex': 10, (1, 'pass'): 6, (0, 'pass'): 4}) 9304cd788a33daa049ed5d7ee49ddf6804906519b435cb4c95c264f77610e25d
+TEST sixstep.2.7.0 5 Counter({'maps': 15, (2, 'pass'): 10, 'ex': 9, (3, 'pass'): 9, (0, 'skip'): 8, (1, 'skip'): 8, (3, 'prime'): 6, (0, 'pass'): 6, (1, 'pass'): 6, (2, 'prime'): 5, (0, 'prime'): 1, (1, 'prime'): 1}) 964c933b8a215f578757cb21ce8a4158ef54f3a60fb1091616b48b6df9f9f4c2
+TEST sixstep.3.7.0 19 Counter({'maps': 46, (1, 'pass'): 34, (0, 'skip'): 30, (0, 'pass'): 14, (1, 'prime'): 12, 'ex': 12, (0, 'prime'): 2}) 0d7df9fc5521b22679f33c0a9e989bd5f3aa3d4c9f61e9968cd239b2b6ad1a0d
+TEST sixstep.1.11.0 7 Counter({'maps': 16, (0, 'skip'): 12, (1, 'pass'): 10, (1, 'prime'): 6, 'ex': 6, (0, 'pass'): 4}) 259dcc5c6df25c64af702bc80af0953038439dcf803ab6b70286f465957c8b12
+TEST sixstep.2.11.0 5 Counter({'maps': 15, (2, 'pass'): 11, (3, 'pass'): 11, (0, 'skip'): 8, (1, 'skip'): 8, 'ex': 7, (0, 'pass'): 6, (1, 'pass'): 6, (2, 'prime'): 4, (3, 'prime'): 4, (0, 'prime'): 1, (1, 'prime'): 1}) 9cc4b33205f89201587097f8c68750f9cc0300eb71bcd4c647e143b439dfb144
+TEST sixstep.3.11.0 19 Counter({'maps': 46, (0, 'skip'): 30, (1, 'pass'): 28, (0, 'pass'): 16, (1, 'prime'): 16, 'ex': 16, (1, 'skip'): 2}) f9e2af342c082a7a4149b7c0725e85b0651162b6e22eb4bc0283fa5a1fd9d12c
+TEST sixstep.1.13.0 7 Counter({'maps': 16, (1, 'pass'): 12, (0, 'skip'): 12, (0, 'pass'): 4, (1, 'prime'): 4, 'ex': 4}) 02d4d10abeb55164b4987ecc5072f760d7b949f0415dd15411f21dae14906d05
+TEST sixstep.2.13.0 5 Counter({'maps': 15, (2, 'pass'): 13, (3, 'pass'): 13, (0, 'skip'): 8, (1, 'skip'): 8, (0, 'pass'): 7, (1, 'pass'): 6, 'ex': 3, (2, 'prime'): 2, (3, 'prime'): 2, (1, 'prime'): 1}) 610dccd42f560a88f69fdfa152e0c19e05536ccd51295072d4e244f5379193fe
+TEST sixstep.3.13.0 19 Counter({'maps': 46, (1, 'pass'): 32, (0, 'skip'): 30, (0, 'pass'): 16, (1, 'prime'): 14, 'ex': 14}) 4bba5cccf7daf8a8ccb296a77418877e1ac964d2221de7eaf471fb790f969360
+TEST sixstep.1.17.0 7 Counter({'maps': 16, (1, 'pass'): 14, (0, 'skip'): 12, (0, 'pass'): 4, (1, 'prime'): 2, 'ex': 2}) 16591efeadc04834e211109080339d964da5991f1e5fade12d3c7966d7cf2b73
+TEST sixstep.2.17.0 5 Counter({'maps': 15, (2, 'pass'): 12, (3, 'pass'): 12, (0, 'skip'): 8, (1, 'skip'): 8, (0, 'pass'): 6, (1, 'pass'): 6, (2, 'prime'): 3, (3, 'prime'): 3, 'ex': 3, (0, 'prime'): 1, (1, 'prime'): 1}) e7025535cf00f24eb667fc4c64b45e17274b088be79cd0f03f686d8d3eb2bd1f
+TEST sixstep.3.17.0 19 Counter({'maps': 46, (1, 'pass'): 36, (0, 'skip'): 30, (0, 'pass'): 14, 'ex': 12, (1, 'prime'): 10, (0, 'prime'): 2}) 46c0da269f1c67938aa3a017a50a9631e806a49c0da9410613aa79e6c998f0d9
+TEST sixstep.1.19.0 7 Counter({'maps': 16, (0, 'skip'): 12, (1, 'pass'): 10, (1, 'prime'): 6, 'ex': 6, (0, 'pass'): 4}) 9e1ec845dca4e52912b8c3fdb2a6044e06e3a102fde875b696cb0c5bdca98271
+TEST sixstep.2.19.0 5 Counter({'maps': 15, (3, 'pass'): 12, (2, 'pass'): 11, (0, 'skip'): 8, (1, 'skip'): 8, 'ex': 7, (0, 'pass'): 6, (1, 'pass'): 6, (2, 'prime'): 4, (3, 'prime'): 3, (0, 'prime'): 1, (1, 'prime'): 1}) bef58a92459d841cbe353d1aa54699c2909291e13ddf5d4f4cb54ad481317767
+TEST sixstep.3.19.0 19 Counter({'maps': 46, (1, 'pass'): 40, (0, 'skip'): 30, 'ex': 10, (0, 'pass'): 10, (0, 'prime'): 6, (1, 'prime'): 6}) c6ef40edcebd613665e1113b45d2a17a8813bf7d634200abdea97f969e4f826c
+TEST sixstep.1.23.0 7 Counter({'maps': 16, (0, 'skip'): 12, (1, 'pass'): 10, (1, 'prime'): 6, 'ex': 6, (0, 'pass'): 4}) 76411aa1cc2b26f70dcb029d03def829980a145527a6250efc55d84b127347ae
+TEST sixstep.2.23.0 5 Counter({'maps': 15, (2, 'pass'): 13, (3, 'pass'): 13, (0, 'skip'): 8, (1, 'skip'): 8, (0, 'pass'): 6, (1, 'pass'): 6, 'ex': 3, (3, 'prime'): 2, (2, 'prime'): 2, (0, 'prime'): 1, (1, 'prime'): 1}) d266dd18adf60a7d08c3aa1d238012c01d542d20ea1141aa1a498af32884f352
+TEST sixstep.3.23.0 19 Counter({'maps': 46, (1, 'pass'): 38, (0, 'skip'): 30, 'ex': 12, (0, 'pass'): 12, (1, 'prime'): 8, (0, 'prime'): 4}) ec24f01b693bfc9830d6aff86a6dbe7a758030fed372abd8fcd819db7031ab20
+TEST sixstep.1.29.0 7 Counter({'maps': 16, (1, 'pass'): 14, (0, 'skip'): 12, (0, 'pass'): 4, (1, 'prime'): 2, 'ex': 2}) 30a9f65b73bd1c03ae3ac8736b108be99c9475d8e8fce884d3b3159dddf3af45
+TEST sixstep.2.29.0 5 Counter({'maps': 15, (3, 'pass'): 13, (2, 'pass'): 12, (0, 'skip'): 8, (1, 'skip'): 8, (0, 'pass'): 7, (1, 'pass'): 6, (2, 'prime'): 3, 'ex': 3, (3, 'prime'): 2, (1, 'prime'): 1}) 2582bee4e36d840f9b60e985a456d71141a23e7f1b8062dea217598c0f5df9ff
+TEST sixstep.3.29.0 19 Counter({'maps': 46, (1, 'pass'): 30, (0, 'skip'): 30, 'ex': 18, (1, 'prime'): 16, (0, 'pass'): 12, (0, 'prime'): 4}) b9037558b274b58b5c39b24ac5330ce8fb7a3a9ae2040998477860eab16b1908
+TEST sixstep.1.31.0 7 Counter({'maps': 16, (1, 'pass'): 12, (0, 'skip'): 12, (0, 'pass'): 4, (1, 'prime'): 4, 'ex': 4}) a17cce91fa45d29e698bc7d001528bc87e9c497e9c762b2b6f253296fbb6c0b3
+TEST sixstep.2.31.0 5 Counter({'maps': 15, (2, 'pass'): 9, 'ex': 9, (3, 'pass'): 9, (0, 'skip'): 8, (1, 'skip'): 8, (3, 'prime'): 6, (2, 'prime'): 6, (0, 'pass'): 6, (1, 'pass'): 6, (0, 'prime'): 1, (1, 'prime'): 1}) def04ce2d814d44cbd39317091b3e24748f882cd5ac8358a92b8a1e8634442c2
+TEST sixstep.3.31.0 19 Counter({'maps': 46, (1, 'pass'): 36, (0, 'skip'): 30, 'ex': 14, (0, 'pass'): 12, (1, 'prime'): 10, (0, 'prime'): 4}) 38f7bed2ef4f66e62537a93d05e58c578c1f51b953277452876202b29fac33a6
+
+real	0m44.078s
+user	0m21.846s
+sys	0m0.125s
+RUN_DONE

@@ -1,0 +1,32 @@
+CHECK 11 241 det 12
+delta.m11.241 Counter({'knots': 200})
+delta.m11.241 Counter({'knots': 400, 'pass': 8})
+delta.m11.241 Counter({'knots': 600, 'pass': 8})
+delta.m11.241 Counter({'knots': 800, 'pass': 8})
+delta.m11.241 Counter({'knots': 1000, 'pass': 8})
+delta.m11.241 Counter({'knots': 1200, 'pass': 12})
+delta.m11.241 Counter({'knots': 1400, 'pass': 20})
+delta.m11.241 Counter({'knots': 1600, 'pass': 24})
+delta.m11.241 Counter({'knots': 1800, 'pass': 24})
+delta.m11.241 Counter({'knots': 2000, 'pass': 24})
+delta.m11.241 Counter({'knots': 2200, 'pass': 24})
+delta.m11.241 Counter({'knots': 2400, 'pass': 24})
+delta.m11.241 Counter({'knots': 2600, 'pass': 24})
+delta.m11.241 Counter({'knots': 2800, 'pass': 24})
+delta.m11.241 Counter({'knots': 3000, 'pass': 24})
+delta.m11.241 Counter({'knots': 3200, 'pass': 24})
+delta.m11.241 Counter({'knots': 3400, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 3600, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 3800, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 4000, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 4200, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 4400, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 4600, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 4800, 'pass': 24, 'prime': 2})
+delta.m11.241 Counter({'knots': 5000, 'pass': 24, 'prime': 2})
+END delta.m11.241 Counter({'knots': 5184, 'pass': 24, 'prime': 2})
+
+real	0m1.297s
+user	0m0.407s
+sys	0m0.079s
+RUN_DONE

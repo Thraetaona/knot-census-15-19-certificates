@@ -1,0 +1,24 @@
+controls Counter({(241, 'pass'): 2500, 'live': 2500, 'tested': 2500})
+controls Counter({(241, 'pass'): 5000, 'live': 5000, 'tested': 5000})
+controls Counter({(241, 'pass'): 7500, 'live': 7500, 'tested': 7500})
+controls Counter({(241, 'pass'): 10000, 'live': 10000, 'tested': 10000})
+controls Counter({(241, 'pass'): 12500, 'live': 12500, 'tested': 12500})
+controls Counter({(241, 'pass'): 15000, 'live': 15000, 'tested': 15000})
+controls Counter({(241, 'pass'): 17500, 'live': 17500, 'tested': 17500})
+controls Counter({(241, 'pass'): 20000, 'live': 20000, 'tested': 20000})
+controls Counter({(241, 'pass'): 22500, 'live': 22500, 'tested': 22500})
+controls Counter({(241, 'pass'): 25000, 'live': 25000, 'tested': 25000})
+controls Counter({(241, 'pass'): 27500, 'live': 27500, 'tested': 27500})
+controls Counter({(241, 'pass'): 30000, 'live': 30000, 'tested': 30000})
+controls Counter({(241, 'pass'): 32500, 'live': 32500, 'tested': 32500})
+controls Counter({(241, 'pass'): 35000, 'live': 35000, 'tested': 35000})
+controls Counter({(241, 'pass'): 37500, 'live': 37500, 'tested': 37500})
+controls Counter({(241, 'pass'): 40000, 'live': 40000, 'tested': 40000})
+controls Counter({(241, 'pass'): 42500, 'live': 42500, 'tested': 42500})
+DONE controls Counter({(241, 'pass'): 42584, 'live': 42584, 'tested': 42584})
+DONE delta Counter({'tested': 804, (241, 'prime'): 500, (241, 'pass'): 304, (601, 'prime'): 186, (601, 'pass'): 118, (1201, 'prime'): 62, (1201, 'pass'): 56, (1801, 'pass'): 36, 'live': 36, (1801, 'prime'): 20})
+
+real	0m31.711s
+user	0m31.290s
+sys	0m0.305s
+RUN_DONE

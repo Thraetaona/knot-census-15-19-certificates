@@ -1,0 +1,13 @@
+CONTROL Counter({'pass': 3996, 'skip': 4})
+CONTROL Counter({'pass': 7996, 'skip': 4})
+CONTROL Counter({'pass': 11996, 'skip': 4})
+CONTROL Counter({'pass': 15996, 'skip': 4})
+CONTROL Counter({'pass': 19996, 'skip': 4})
+CONTROL Counter({'pass': 23996, 'skip': 4})
+CONTROL Counter({'pass': 27996, 'skip': 4})
+CONTROL Counter({'pass': 31996, 'skip': 4})
+CONTROL Counter({'pass': 35996, 'skip': 4})
+CONTROL Counter({'pass': 39996, 'skip': 4})
+CALIBRATED Counter({'pass': 42580, 'skip': 4})
+DONE Counter({('19nh_000122860', 'skip'): 8, ('19nh_000040559', 'pass'): 4, ('19nh_000122860', 'pass'): 4, ('18nh_00051604', 'skip'): 2, ('18nh_01181370', 'prime'): 2, ('18nh_01181370', 'skip'): 2, ('18nh_17555787', 'prime'): 2, ('19nh_000126750', 'prime'): 2, ('19nh_000642184', 'skip'): 2, ('19nh_001064309', 'prime'): 2, ('19nh_002705658', 'prime'): 2, ('19nh_016692305', 'prime'): 2, ('19nh_020382484', 'prime'): 2})
+RUN_DONE

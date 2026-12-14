@@ -1,0 +1,10 @@
+CONTROL ztwins1.10 Counter({'pass': 3683}) 62fefb8a496dc9ec4173302fa3045480b2c5753711c341497c258d132c868a33
+CONTROL ztwins1.20 Counter({'pass': 3683}) 4f613aa72576d056a098fea495fe6fc6e7a7f5c07f64ad7bcf22fc4c90e1d6d6
+CONTROL ztwins1.11 Counter({'pass': 3677, 'skip': 6}) 61d53280ae7ea825009805b1b7824d3a30b483a439254606c310e4e2e4df63a6
+CONTROL ztwins1.21 Counter({'pass': 3683}) 33deb3a428bdabe80f2bc4c42e494e763c4fe0fd995a34c58e0fe7c430e08659
+CONTROL ztwins1.22 Counter({'pass': 3677, 'skip': 6}) c0e04f490af48fc0d22ae6057c31acd03944d3d192be9bdc154f20f1dcc3ad2d
+
+real	1m14.154s
+user	1m13.116s
+sys	0m0.919s
+RUN_DONE

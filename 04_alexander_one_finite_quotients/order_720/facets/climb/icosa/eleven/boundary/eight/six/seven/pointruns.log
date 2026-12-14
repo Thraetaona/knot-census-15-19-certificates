@@ -1,0 +1,43 @@
+DONE controls.ind.13.2 Counter({'pass': 6737, 'skip': 78})
+DONE delta.ind.13.2 Counter({'pass': 13, 'prime': 7})
+
+real	0m25.384s
+user	0m25.042s
+sys	0m0.285s
+DONE controls.ind.13.3 Counter({'pass': 6030, 'skip': 785})
+DONE delta.ind.13.3 Counter({'skip': 16, 'pass': 4})
+
+real	0m25.659s
+user	0m25.303s
+sys	0m0.270s
+DONE controls.ind.13.6 Counter({'pass': 6321, 'skip': 494})
+DONE delta.ind.13.6 Counter({'prime': 10, 'pass': 10})
+
+real	0m26.930s
+user	0m26.560s
+sys	0m0.265s
+DONE controls.ind.103.2 Counter({'pass': 6815})
+DONE delta.ind.103.2 Counter({'pass': 12, 'prime': 8})
+
+real	0m24.229s
+user	0m23.868s
+sys	0m0.207s
+DONE controls.ind.103.3 Counter({'pass': 6809, 'skip': 6})
+DONE delta.ind.103.3 Counter({'skip': 16, 'pass': 4})
+
+real	0m26.772s
+user	0m26.456s
+sys	0m0.231s
+DONE controls.ind.103.6 Counter({'pass': 6815})
+DONE delta.ind.103.6 Counter({'prime': 11, 'pass': 9})
+
+real	0m27.649s
+user	0m27.325s
+sys	0m0.259s
+DONE controls.ind.521.2 Counter({'pass': 6815})
+DONE delta.ind.521.2 Counter({'pass': 13, 'prime': 7})
+
+real	0m26.212s
+user	0m25.942s
+sys	0m0.241s
+RUN_DONE

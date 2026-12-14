@@ -1,0 +1,7 @@
+PASS Node triple 2 0 1 0 2 0 1 0
+PASS Node all 45633 39343c90222017065af8a73eeec68cea9a2fc416dadc6ea8f18376992767e5cb
+
+real	2m14.218s
+user	0m43.477s
+sys	0m0.164s
+RUN_DONE

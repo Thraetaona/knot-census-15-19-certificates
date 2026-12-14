@@ -1,0 +1,49 @@
+CHECK 4 11 det 5
+delta.m4.11 Counter({'knots': 200, 'pass': 34, 'prime': 24})
+delta.m4.11 Counter({'knots': 400, 'prime': 62, 'pass': 54})
+delta.m4.11 Counter({'knots': 600, 'prime': 82, 'pass': 72})
+delta.m4.11 Counter({'knots': 800, 'prime': 108, 'pass': 84})
+delta.m4.11 Counter({'knots': 1000, 'prime': 124, 'pass': 96})
+delta.m4.11 Counter({'knots': 1200, 'prime': 144, 'pass': 116})
+delta.m4.11 Counter({'knots': 1400, 'prime': 178, 'pass': 138, 'skip': 2})
+delta.m4.11 Counter({'knots': 1600, 'prime': 196, 'pass': 154, 'skip': 2})
+delta.m4.11 Counter({'knots': 1800, 'prime': 226, 'pass': 174, 'skip': 2})
+delta.m4.11 Counter({'knots': 2000, 'prime': 242, 'pass': 186, 'skip': 2})
+delta.m4.11 Counter({'knots': 2200, 'prime': 268, 'pass': 210, 'skip': 2})
+delta.m4.11 Counter({'knots': 2400, 'prime': 280, 'pass': 214, 'skip': 2})
+delta.m4.11 Counter({'knots': 2600, 'prime': 290, 'pass': 222, 'skip': 2})
+delta.m4.11 Counter({'knots': 2800, 'prime': 312, 'pass': 230, 'skip': 2})
+delta.m4.11 Counter({'knots': 3000, 'prime': 324, 'pass': 236, 'skip': 2})
+delta.m4.11 Counter({'knots': 3200, 'prime': 340, 'pass': 250, 'skip': 2})
+delta.m4.11 Counter({'knots': 3400, 'prime': 368, 'pass': 256, 'skip': 2})
+delta.m4.11 Counter({'knots': 3600, 'prime': 384, 'pass': 260, 'skip': 2})
+delta.m4.11 Counter({'knots': 3800, 'prime': 402, 'pass': 264, 'skip': 2})
+delta.m4.11 Counter({'knots': 4000, 'prime': 422, 'pass': 286, 'skip': 2})
+delta.m4.11 Counter({'knots': 4200, 'prime': 434, 'pass': 298, 'skip': 2})
+delta.m4.11 Counter({'knots': 4400, 'prime': 446, 'pass': 306, 'skip': 2})
+delta.m4.11 Counter({'knots': 4600, 'prime': 478, 'pass': 310, 'skip': 2})
+delta.m4.11 Counter({'knots': 4800, 'prime': 508, 'pass': 328, 'skip': 2})
+delta.m4.11 Counter({'knots': 5000, 'prime': 524, 'pass': 336, 'skip': 2})
+END delta.m4.11 Counter({'knots': 5184, 'prime': 538, 'pass': 344, 'skip': 2})
+
+real	0m2.057s
+user	0m0.834s
+sys	0m0.098s
+4 Counter({'diagrams': 400, 'minors': 62})
+4 Counter({'diagrams': 800, 'minors': 108})
+4 Counter({'diagrams': 1200, 'minors': 144})
+4 Counter({'diagrams': 1600, 'minors': 196})
+4 Counter({'diagrams': 2000, 'minors': 242})
+4 Counter({'diagrams': 2400, 'minors': 280})
+4 Counter({'diagrams': 2800, 'minors': 312})
+4 Counter({'diagrams': 3200, 'minors': 340})
+4 Counter({'diagrams': 3600, 'minors': 384})
+4 Counter({'diagrams': 4000, 'minors': 422})
+4 Counter({'diagrams': 4400, 'minors': 446})
+4 Counter({'diagrams': 4800, 'minors': 508})
+DONE 4 Counter({'diagrams': 5184, 'minors': 538})
+
+real	0m3.561s
+user	0m1.516s
+sys	0m0.076s
+RUN_DONE

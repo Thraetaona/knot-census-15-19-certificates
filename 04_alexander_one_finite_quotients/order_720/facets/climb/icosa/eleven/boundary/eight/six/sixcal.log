@@ -1,0 +1,37 @@
+
+real	0m5.942s
+user	0m5.931s
+sys	0m0.009s
+16n424914 Counter({'pass': 260, 'skip': 2, 'diagrams': 1})
+18nh_01814106 Counter({'pass': 350, 'skip': 2, 'diagrams': 2})
+18nh_01872227 Counter({'pass': 380, 'diagrams': 3, 'skip': 2})
+19nh_000267780 Counter({'pass': 428, 'diagrams': 4, 'skip': 2})
+19nh_000458099 Counter({'pass': 472, 'diagrams': 5, 'skip': 2})
+19nh_000595986 Counter({'pass': 504, 'diagrams': 6, 'skip': 2})
+19nh_000616024 Counter({'pass': 524, 'diagrams': 7, 'skip': 2})
+19nh_000889975 Counter({'pass': 574, 'diagrams': 8, 'skip': 2})
+19nh_002636628 Counter({'pass': 608, 'diagrams': 9, 'skip': 4})
+19nh_009059031 Counter({'pass': 644, 'diagrams': 10, 'skip': 4})
+19nh_009668884 Counter({'pass': 678, 'diagrams': 11, 'skip': 4})
+19nh_019761670 Counter({'pass': 710, 'diagrams': 12, 'skip': 4})
+19nh_029859281 Counter({'pass': 730, 'diagrams': 13, 'skip': 4})
+19nh_051162051 Counter({'pass': 900, 'diagrams': 14, 'skip': 4})
+K11a58 Counter({'pass': 930, 'diagrams': 15, 'skip': 4})
+K12a990 Counter({'pass': 1126, 'diagrams': 16, 'skip': 4})
+K15n165174 Counter({'pass': 1158, 'diagrams': 17, 'skip': 4})
+K6a3 Counter({'pass': 1166, 'diagrams': 18, 'skip': 4})
+K8a16 Counter({'pass': 1168, 'diagrams': 19, 'skip': 4})
+K8n1 Counter({'pass': 1194, 'diagrams': 20, 'skip': 4})
+mxcap_00000 Counter({'pass': 1744, 'diagrams': 21, 'skip': 4})
+mxcap_00001 Counter({'pass': 1926, 'diagrams': 22, 'skip': 4})
+mxcap_00002 Counter({'pass': 2264, 'diagrams': 23, 'skip': 4})
+mxcap_00003 Counter({'pass': 2506, 'diagrams': 24, 'skip': 4})
+mxcap_00004 Counter({'pass': 42364, 'diagrams': 25, 'skip': 4})
+mxcap_00005 Counter({'pass': 42570, 'diagrams': 26, 'skip': 4})
+trefoil Counter({'pass': 42580, 'diagrams': 27, 'skip': 4})
+DONE controls Counter({'pass': 42580, 'diagrams': 27, 'skip': 4})
+
+real	0m53.400s
+user	0m52.757s
+sys	0m0.430s
+RUN_DONE

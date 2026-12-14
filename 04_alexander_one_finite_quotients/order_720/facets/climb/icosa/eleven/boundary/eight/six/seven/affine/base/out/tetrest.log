@@ -1,0 +1,5 @@
+pid 3321175's current affinity list: 3,7,10,14,15,20,32,35,41,43,53,54,56,58,60,62,67,71,74,78,79,84,96,99,105,107,117,118,120,122,124,126
+pid 3321175's new affinity list: 53
+Counter({'lines': 591, 'knots': 406, 'active': 211, 'peripheral': 190, 'norm': 92, 'zeros': 0})
+out/rest.tetra.0.jsonl 406 0
+RUN_DONE

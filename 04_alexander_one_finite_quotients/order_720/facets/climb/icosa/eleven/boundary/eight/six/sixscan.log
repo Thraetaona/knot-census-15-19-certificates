@@ -1,0 +1,35 @@
+
+real	0m8.260s
+user	0m8.047s
+sys	0m0.061s
+17nh_5686690 Counter({'longitude': 3160, 'proper': 1568, 'diagrams': 250, ('central', 4): 182, ('central', 2): 182, ('central', 3): 172, 'prime': 170, ('central', 1): 134, ('central', 5): 134, 'pass': 24, 'skip': 2})
+18nh_01766653 Counter({'longitude': 6480, 'proper': 3412, 'diagrams': 500, ('central', 4): 360, ('central', 2): 360, 'prime': 354, ('central', 3): 352, ('central', 1): 258, ('central', 5): 258, 'pass': 72, 'skip': 14})
+18nh_05874066 Counter({'longitude': 9884, 'proper': 5364, 'diagrams': 750, ('central', 4): 596, ('central', 2): 596, ('central', 3): 564, 'prime': 538, ('central', 1): 438, ('central', 5): 438, 'pass': 100, 'skip': 14})
+18nh_16569209 Counter({'longitude': 13956, 'proper': 7200, 'diagrams': 1000, ('central', 4): 860, ('central', 2): 860, 'prime': 764, ('central', 3): 748, ('central', 1): 616, ('central', 5): 616, 'pass': 142, 'skip': 14})
+19nh_000205415 Counter({'longitude': 17696, 'proper': 9056, 'diagrams': 1250, ('central', 4): 1066, ('central', 2): 1066, 'prime': 964, ('central', 3): 956, ('central', 1): 808, ('central', 5): 808, 'pass': 198, 'skip': 26})
+19nh_001693129 Counter({'longitude': 20956, 'proper': 10880, 'diagrams': 1500, ('central', 4): 1230, ('central', 2): 1230, ('central', 3): 1168, 'prime': 1098, ('central', 1): 1002, ('central', 5): 1002, 'pass': 242, 'skip': 28})
+19nh_003891473 Counter({'longitude': 24344, 'proper': 12688, 'diagrams': 1750, ('central', 4): 1452, ('central', 2): 1452, ('central', 3): 1320, 'prime': 1284, ('central', 1): 1162, ('central', 5): 1162, 'pass': 284, 'skip': 28})
+19nh_006401170 Counter({'longitude': 27540, 'proper': 14464, 'diagrams': 2000, ('central', 4): 1580, ('central', 2): 1580, ('central', 3): 1456, 'prime': 1452, ('central', 1): 1306, ('central', 5): 1306, 'pass': 312, 'skip': 28})
+19nh_009760466 Counter({'longitude': 31584, 'proper': 16604, 'diagrams': 2250, ('central', 4): 1778, ('central', 2): 1778, ('central', 3): 1740, 'prime': 1732, ('central', 1): 1486, ('central', 5): 1486, 'pass': 362, 'skip': 30})
+19nh_013956041 Counter({'longitude': 35136, 'proper': 18208, 'diagrams': 2500, 'prime': 1978, ('central', 4): 1974, ('central', 2): 1974, ('central', 3): 1908, ('central', 1): 1680, ('central', 5): 1680, 'pass': 408, 'skip': 30})
+19nh_020287632 Counter({'longitude': 38612, 'proper': 20180, 'diagrams': 2750, 'prime': 2232, ('central', 4): 2176, ('central', 2): 2176, ('central', 3): 2164, ('central', 1): 1852, ('central', 5): 1852, 'pass': 470, 'skip': 30})
+19nh_027308081 Counter({'longitude': 42400, 'proper': 21872, 'diagrams': 3000, 'prime': 2400, ('central', 4): 2340, ('central', 2): 2340, ('central', 3): 2292, ('central', 1): 1980, ('central', 5): 1980, 'pass': 502, 'skip': 30})
+19nh_035577326 Counter({'longitude': 46192, 'proper': 23648, 'diagrams': 3250, 'prime': 2602, ('central', 4): 2534, ('central', 2): 2534, ('central', 3): 2508, ('central', 1): 2156, ('central', 5): 2156, 'pass': 532, 'skip': 30})
+19nh_044771824 Counter({'longitude': 49728, 'proper': 25512, 'diagrams': 3500, 'prime': 2830, ('central', 4): 2736, ('central', 2): 2736, ('central', 3): 2684, ('central', 1): 2318, ('central', 5): 2318, 'pass': 564, 'skip': 30})
+19nh_054722783 Counter({'longitude': 53520, 'proper': 27184, 'diagrams': 3750, 'prime': 3032, ('central', 4): 2912, ('central', 2): 2912, ('central', 3): 2872, ('central', 1): 2498, ('central', 5): 2498, 'pass': 594, 'skip': 30})
+19nh_067024812 Counter({'longitude': 57008, 'proper': 28960, 'diagrams': 4000, 'prime': 3214, ('central', 4): 3086, ('central', 2): 3086, ('central', 3): 3068, ('central', 1): 2642, ('central', 5): 2642, 'pass': 636, 'skip': 30})
+19nh_083709310 Counter({'longitude': 60784, 'proper': 30408, 'diagrams': 4250, 'prime': 3426, ('central', 4): 3260, ('central', 2): 3260, ('central', 3): 3208, ('central', 1): 2830, ('central', 5): 2830, 'pass': 652, 'skip': 30})
+19nh_107274034 Counter({'longitude': 64564, 'proper': 32320, 'diagrams': 4500, 'prime': 3672, ('central', 4): 3528, ('central', 2): 3528, ('central', 3): 3412, ('central', 1): 2998, ('central', 5): 2998, 'pass': 690, 'skip': 30})
+19nh_134402277 Counter({'longitude': 68520, 'proper': 33996, 'diagrams': 4750, 'prime': 3844, ('central', 4): 3718, ('central', 2): 3718, ('central', 3): 3624, ('central', 1): 3158, ('central', 5): 3158, 'pass': 714, 'skip': 30})
+19nh_181764536 Counter({'longitude': 72528, 'proper': 36020, 'diagrams': 5000, 'prime': 4060, ('central', 3): 3880, ('central', 4): 3876, ('central', 2): 3876, ('central', 1): 3430, ('central', 5): 3430, 'pass': 750, 'skip': 30})
+DONE delta Counter({'longitude': 75228, 'proper': 37216, 'diagrams': 5184, 'prime': 4212, ('central', 3): 4124, ('central', 4): 4016, ('central', 2): 4016, ('central', 1): 3572, ('central', 5): 3572, 'pass': 774, 'skip': 30})
+
+real	0m5.216s
+user	0m5.109s
+sys	0m0.080s
+DONE Counter({'checked': 4212})
+
+real	0m10.562s
+user	0m10.116s
+sys	0m0.333s
+RUN_DONE

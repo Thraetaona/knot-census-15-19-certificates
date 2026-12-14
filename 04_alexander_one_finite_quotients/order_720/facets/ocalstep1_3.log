@@ -1,0 +1,8 @@
+TEST sixstep.1.7.1 3050 Counter({(1, 'pass'): 3683, 'maps': 3683, (0, 'pass'): 3677, (0, 'skip'): 6}) 189ad05fd84dd3237a80f442a6ee742ba4730d7399559f4a3c339711d367f6e4
+TEST sixstep.2.7.1 3050 Counter({(2, 'pass'): 7249, (3, 'pass'): 7249, 'maps': 7249, (0, 'pass'): 7248, (1, 'pass'): 7248, (0, 'skip'): 1, (1, 'skip'): 1}) 92c3b11b571df2ccc25967863fadeb2f6f5c879b7d71a7b7c3af57c86fb6a67e
+TEST sixstep.3.7.1 3049 Counter({(1, 'pass'): 3309, 'maps': 3309, (0, 'pass'): 3297, (0, 'skip'): 12}) f9dfd63c31c19d48e573ce6ea2dfbf323f3245a83ea2e66f7cf2972ebb7087d9
+
+real	14m54.806s
+user	7m30.924s
+sys	0m2.538s
+RUN_DONE

@@ -1,0 +1,28 @@
+5184 out/delta.in
+
+real	0m7.779s
+user	0m7.751s
+sys	0m0.028s
+5184
+Counter({'colors': 809, 'longitude': 485, 'knots': 250, 'central': 151, 'prime': 140, 'live': 33, 'possible': 30, 'none': 17})
+Counter({'colors': 1627, 'longitude': 1001, 'knots': 500, 'prime': 289, 'central': 257, 'live': 77, 'possible': 64, 'none': 39, 'zero': 3})
+Counter({'colors': 2522, 'longitude': 1557, 'knots': 750, 'prime': 449, 'central': 391, 'live': 122, 'possible': 104, 'none': 60, 'zero': 3})
+Counter({'colors': 3414, 'longitude': 2087, 'knots': 1000, 'prime': 619, 'central': 541, 'live': 164, 'possible': 142, 'none': 74, 'zero': 3})
+Counter({'colors': 4260, 'longitude': 2593, 'knots': 1250, 'prime': 789, 'central': 663, 'live': 212, 'possible': 186, 'none': 91, 'zero': 3})
+Counter({'colors': 5139, 'longitude': 3167, 'knots': 1500, 'prime': 925, 'central': 790, 'live': 253, 'possible': 216, 'none': 104, 'zero': 4})
+Counter({'colors': 5961, 'longitude': 3700, 'knots': 1750, 'prime': 1054, 'central': 909, 'live': 294, 'possible': 252, 'none': 120, 'zero': 4})
+Counter({'colors': 6815, 'longitude': 4211, 'knots': 2000, 'prime': 1228, 'central': 1035, 'live': 337, 'possible': 292, 'none': 130, 'zero': 4})
+Counter({'colors': 7760, 'longitude': 4819, 'knots': 2250, 'prime': 1392, 'central': 1163, 'live': 382, 'possible': 329, 'none': 138, 'zero': 4})
+Counter({'colors': 8569, 'longitude': 5317, 'knots': 2500, 'prime': 1530, 'central': 1299, 'live': 418, 'possible': 363, 'none': 149, 'zero': 5})
+Counter({'colors': 9500, 'longitude': 5886, 'knots': 2750, 'prime': 1712, 'central': 1443, 'live': 454, 'possible': 398, 'none': 164, 'zero': 5})
+Counter({'colors': 10291, 'longitude': 6365, 'knots': 3000, 'prime': 1861, 'central': 1569, 'live': 491, 'possible': 433, 'none': 176, 'zero': 5})
+Counter({'colors': 11163, 'longitude': 6924, 'knots': 3250, 'prime': 2002, 'central': 1708, 'live': 524, 'possible': 463, 'none': 187, 'zero': 5})
+Counter({'colors': 12019, 'longitude': 7436, 'knots': 3500, 'prime': 2180, 'central': 1840, 'live': 558, 'possible': 497, 'none': 197, 'zero': 5})
+Counter({'colors': 12902, 'longitude': 7989, 'knots': 3750, 'prime': 2329, 'central': 1989, 'live': 590, 'possible': 529, 'none': 216, 'zero': 5})
+Counter({'colors': 13794, 'longitude': 8540, 'knots': 4000, 'prime': 2463, 'central': 2157, 'live': 629, 'possible': 565, 'none': 227, 'zero': 5})
+Counter({'colors': 14567, 'longitude': 9032, 'knots': 4250, 'prime': 2606, 'central': 2272, 'live': 652, 'possible': 588, 'none': 241, 'zero': 5})
+Counter({'colors': 15460, 'longitude': 9600, 'knots': 4500, 'prime': 2761, 'central': 2412, 'live': 681, 'possible': 612, 'none': 252, 'zero': 6})
+Counter({'colors': 16300, 'longitude': 10144, 'knots': 4750, 'prime': 2913, 'central': 2533, 'live': 704, 'possible': 634, 'none': 274, 'zero': 6})
+Counter({'colors': 17259, 'longitude': 10740, 'knots': 5000, 'prime': 3074, 'central': 2702, 'live': 736, 'possible': 663, 'none': 286, 'zero': 7})
+Counter({'colors': 17907, 'longitude': 11106, 'knots': 5184, 'prime': 3209, 'central': 2823, 'live': 762, 'possible': 685, 'none': 292, 'zero': 7})
+RUN_DONE

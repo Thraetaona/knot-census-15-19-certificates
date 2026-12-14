@@ -1,0 +1,63 @@
+CHECK 8 337 det 9
+delta.m8.337 Counter({'knots': 200, 'prime': 189, 'pass': 33})
+delta.m8.337 Counter({'prime': 405, 'knots': 400, 'pass': 60})
+delta.m8.337 Counter({'knots': 600, 'prime': 558, 'pass': 96})
+delta.m8.337 Counter({'knots': 800, 'prime': 744, 'pass': 114})
+delta.m8.337 Counter({'knots': 1000, 'prime': 933, 'pass': 138})
+delta.m8.337 Counter({'knots': 1200, 'prime': 1161, 'pass': 156, 'skip': 3})
+delta.m8.337 Counter({'knots': 1400, 'prime': 1314, 'pass': 192, 'skip': 3})
+delta.m8.337 Counter({'knots': 1600, 'prime': 1569, 'pass': 210, 'skip': 3})
+delta.m8.337 Counter({'knots': 1800, 'prime': 1770, 'pass': 237, 'skip': 3})
+delta.m8.337 Counter({'knots': 2000, 'prime': 1950, 'pass': 264, 'skip': 3})
+delta.m8.337 Counter({'knots': 2200, 'prime': 2133, 'pass': 291, 'skip': 3})
+delta.m8.337 Counter({'knots': 2400, 'prime': 2310, 'pass': 315, 'skip': 3})
+delta.m8.337 Counter({'knots': 2600, 'prime': 2526, 'pass': 354, 'skip': 3})
+delta.m8.337 Counter({'knots': 2800, 'prime': 2694, 'pass': 372, 'skip': 3})
+delta.m8.337 Counter({'knots': 3000, 'prime': 2934, 'pass': 396, 'skip': 3})
+delta.m8.337 Counter({'knots': 3200, 'prime': 3093, 'pass': 420, 'skip': 3})
+delta.m8.337 Counter({'knots': 3400, 'prime': 3267, 'pass': 444, 'skip': 3})
+delta.m8.337 Counter({'knots': 3600, 'prime': 3450, 'pass': 477, 'skip': 3})
+delta.m8.337 Counter({'knots': 3800, 'prime': 3663, 'pass': 504, 'skip': 3})
+delta.m8.337 Counter({'knots': 4000, 'prime': 3864, 'pass': 525, 'skip': 3})
+delta.m8.337 Counter({'knots': 4200, 'prime': 3993, 'pass': 552, 'skip': 3})
+delta.m8.337 Counter({'knots': 4400, 'prime': 4224, 'pass': 576, 'skip': 3})
+delta.m8.337 Counter({'knots': 4600, 'prime': 4386, 'pass': 594, 'skip': 3})
+delta.m8.337 Counter({'knots': 4800, 'prime': 4563, 'pass': 609, 'skip': 3})
+delta.m8.337 Counter({'knots': 5000, 'prime': 4710, 'pass': 639, 'skip': 3})
+END delta.m8.337 Counter({'knots': 5184, 'prime': 4890, 'pass': 660, 'skip': 3})
+
+real	0m55.858s
+user	0m20.295s
+sys	0m0.240s
+CHECK 9 337 det 44
+delta.m9.337 Counter({'knots': 200, 'prime': 30, 'pass': 3})
+delta.m9.337 Counter({'knots': 400, 'prime': 52, 'pass': 8})
+delta.m9.337 Counter({'knots': 600, 'prime': 84, 'pass': 12})
+delta.m9.337 Counter({'knots': 800, 'prime': 100, 'pass': 14})
+delta.m9.337 Counter({'knots': 1000, 'prime': 120, 'pass': 18})
+delta.m9.337 Counter({'knots': 1200, 'prime': 138, 'pass': 21})
+delta.m9.337 Counter({'knots': 1400, 'prime': 171, 'pass': 24})
+delta.m9.337 Counter({'knots': 1600, 'prime': 187, 'pass': 26})
+delta.m9.337 Counter({'knots': 1800, 'prime': 211, 'pass': 29})
+delta.m9.337 Counter({'knots': 2000, 'prime': 235, 'pass': 32})
+delta.m9.337 Counter({'knots': 2200, 'prime': 260, 'pass': 34})
+delta.m9.337 Counter({'knots': 2400, 'prime': 281, 'pass': 37})
+delta.m9.337 Counter({'knots': 2600, 'prime': 318, 'pass': 39})
+delta.m9.337 Counter({'knots': 2800, 'prime': 336, 'pass': 39})
+delta.m9.337 Counter({'knots': 3000, 'prime': 358, 'pass': 41})
+delta.m9.337 Counter({'knots': 3200, 'prime': 380, 'pass': 43})
+delta.m9.337 Counter({'knots': 3400, 'prime': 402, 'pass': 45})
+delta.m9.337 Counter({'knots': 3600, 'prime': 431, 'pass': 49})
+delta.m9.337 Counter({'knots': 3800, 'prime': 454, 'pass': 53})
+delta.m9.337 Counter({'knots': 4000, 'prime': 474, 'pass': 54})
+delta.m9.337 Counter({'knots': 4200, 'prime': 499, 'pass': 56})
+delta.m9.337 Counter({'knots': 4400, 'prime': 518, 'pass': 61})
+delta.m9.337 Counter({'knots': 4600, 'prime': 534, 'pass': 63})
+delta.m9.337 Counter({'knots': 4800, 'prime': 549, 'pass': 63})
+delta.m9.337 Counter({'knots': 5000, 'prime': 577, 'pass': 65})
+END delta.m9.337 Counter({'knots': 5184, 'prime': 593, 'pass': 70})
+
+real	0m10.800s
+user	0m3.488s
+sys	0m0.116s
+RUN_DONE

@@ -1,0 +1,49 @@
+CHECK 12 241 det 226
+delta.m12.241 Counter({'knots': 200})
+delta.m12.241 Counter({'knots': 400, 'pass': 8})
+delta.m12.241 Counter({'knots': 600, 'pass': 8})
+delta.m12.241 Counter({'knots': 800, 'pass': 8})
+delta.m12.241 Counter({'knots': 1000, 'pass': 8})
+delta.m12.241 Counter({'knots': 1200, 'pass': 12})
+delta.m12.241 Counter({'knots': 1400, 'pass': 20})
+delta.m12.241 Counter({'knots': 1600, 'pass': 24})
+delta.m12.241 Counter({'knots': 1800, 'pass': 24})
+delta.m12.241 Counter({'knots': 2000, 'pass': 24})
+delta.m12.241 Counter({'knots': 2200, 'pass': 24})
+delta.m12.241 Counter({'knots': 2400, 'pass': 24})
+delta.m12.241 Counter({'knots': 2600, 'pass': 24})
+delta.m12.241 Counter({'knots': 2800, 'pass': 24})
+delta.m12.241 Counter({'knots': 3000, 'pass': 24})
+delta.m12.241 Counter({'knots': 3200, 'pass': 24})
+delta.m12.241 Counter({'knots': 3400, 'pass': 24})
+delta.m12.241 Counter({'knots': 3600, 'pass': 24})
+delta.m12.241 Counter({'knots': 3800, 'pass': 24})
+delta.m12.241 Counter({'knots': 4000, 'pass': 24})
+delta.m12.241 Counter({'knots': 4200, 'pass': 24})
+delta.m12.241 Counter({'knots': 4400, 'pass': 24})
+delta.m12.241 Counter({'knots': 4600, 'pass': 24})
+delta.m12.241 Counter({'knots': 4800, 'pass': 24})
+delta.m12.241 Counter({'knots': 5000, 'pass': 24})
+END delta.m12.241 Counter({'knots': 5184, 'pass': 24})
+
+real	0m1.259s
+user	0m0.398s
+sys	0m0.096s
+12 Counter({'diagrams': 400})
+12 Counter({'diagrams': 800})
+12 Counter({'diagrams': 1200})
+12 Counter({'diagrams': 1600})
+12 Counter({'diagrams': 2000})
+12 Counter({'diagrams': 2400})
+12 Counter({'diagrams': 2800})
+12 Counter({'diagrams': 3200})
+12 Counter({'diagrams': 3600})
+12 Counter({'diagrams': 4000})
+12 Counter({'diagrams': 4400})
+12 Counter({'diagrams': 4800})
+DONE 12 Counter({'diagrams': 5184})
+
+real	0m0.933s
+user	0m0.293s
+sys	0m0.050s
+RUN_DONE

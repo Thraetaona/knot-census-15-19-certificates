@@ -1,0 +1,14 @@
+CONTROL 1 Counter({'controls': 3683}) 6621d6c1138a57baecd56790959b9e2ef60e118d78cb486a38b599cb28099c38
+PASS 1 three Counter({'all': 28, 'longitude': 16, 'remaining': 12, 'active': 3})
+PASS 1 delta Counter({'all': 22290, 'longitude': 16598, 'remaining': 3116, 'central': 2576, 'active': 1292})
+CONTROL 2 Counter({'controls': 7249}) 57c7df387cc3ad84025d1293cdce02728524b871ee408a504e200f3768381dac
+PASS 2 three Counter({'all': 46, 'proper': 28, 'remaining': 14, 'central': 4, 'active': 3})
+PASS 2 delta Counter({'all': 29570, 'proper': 17206, 'longitude': 7764, 'remaining': 2512, 'central': 2088, 'active': 1076})
+CONTROL 3 Counter({'controls': 3309}) e46b601de1f599b91b95667eeb95a89403046cf65368afa10637da59308f1871
+PASS 3 three Counter({'all': 10, 'remaining': 8, 'active': 3, 'longitude': 2})
+PASS 3 delta Counter({'all': 25682, 'remaining': 8772, 'longitude': 8526, 'central': 8384, 'active': 2884})
+
+real	0m50.306s
+user	0m16.707s
+sys	0m0.038s
+RUN_DONE

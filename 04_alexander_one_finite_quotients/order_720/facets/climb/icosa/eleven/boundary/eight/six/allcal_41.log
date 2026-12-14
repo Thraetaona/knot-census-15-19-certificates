@@ -1,0 +1,9 @@
+PROGRESS Counter({'pass': 6000})
+PROGRESS Counter({'pass': 12000})
+PROGRESS Counter({'pass': 18000})
+PROGRESS Counter({'pass': 24000})
+PROGRESS Counter({'pass': 30000})
+PROGRESS Counter({'pass': 36000})
+PROGRESS Counter({'pass': 42000})
+PASS 8 601 Counter({'pass': 42584}) 41041de2ff94d39f181aea615a66083b263120ceed5b7acbd0c8a2882aa58ec8
+RUN_DONE

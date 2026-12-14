@@ -1,0 +1,31 @@
+8 Counter({'minors': 405, 'diagrams': 400})
+8 Counter({'diagrams': 800, 'minors': 744})
+8 Counter({'diagrams': 1200, 'minors': 1161})
+8 Counter({'diagrams': 1600, 'minors': 1569})
+8 Counter({'diagrams': 2000, 'minors': 1950})
+8 Counter({'diagrams': 2400, 'minors': 2310})
+8 Counter({'diagrams': 2800, 'minors': 2694})
+8 Counter({'diagrams': 3200, 'minors': 3093})
+8 Counter({'diagrams': 3600, 'minors': 3450})
+8 Counter({'diagrams': 4000, 'minors': 3864})
+8 Counter({'diagrams': 4400, 'minors': 4224})
+8 Counter({'diagrams': 4800, 'minors': 4563})
+DONE 8 Counter({'diagrams': 5184, 'minors': 4890})
+9 Counter({'diagrams': 400, 'minors': 52})
+9 Counter({'diagrams': 800, 'minors': 100})
+9 Counter({'diagrams': 1200, 'minors': 138})
+9 Counter({'diagrams': 1600, 'minors': 187})
+9 Counter({'diagrams': 2000, 'minors': 235})
+9 Counter({'diagrams': 2400, 'minors': 281})
+9 Counter({'diagrams': 2800, 'minors': 336})
+9 Counter({'diagrams': 3200, 'minors': 380})
+9 Counter({'diagrams': 3600, 'minors': 431})
+9 Counter({'diagrams': 4000, 'minors': 474})
+9 Counter({'diagrams': 4400, 'minors': 518})
+9 Counter({'diagrams': 4800, 'minors': 549})
+DONE 9 Counter({'diagrams': 5184, 'minors': 593})
+
+real	4m40.852s
+user	1m9.939s
+sys	0m3.502s
+RUN_DONE

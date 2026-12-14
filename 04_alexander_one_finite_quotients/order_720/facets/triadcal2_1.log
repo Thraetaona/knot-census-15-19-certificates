@@ -1,0 +1,15 @@
+CONTROL 3 Counter({(0, 0): 3309}) e1df893764f1d49bb733258fd480ded5ffcd8845dab7255ebb9ccee44e7c63c0
+CONTROL 1 Counter({(0, 0): 3651, (-1, -1): 32}) e9fd06cd6b68c94bded1dcac6351159913ceac1c882c3cce1b99b839cba611b7
+CONTROL 2 Counter({(0, 0): 7221, (-1, -1): 28}) 8ee4ccc617fc57fa6233713e02e880d65401dd8d5b13eacecbad4b023390e42c
+
+real	0m27.724s
+user	0m27.271s
+sys	0m0.246s
+TRIAD 3 Counter({(0, 0): 136, (2, 0): 87, (1, 0): 87, (0, 2): 44, (0, 1): 40})
+TRIAD 1 Counter({(0, 0): 122, (0, 1): 14, (0, 2): 12})
+TRIAD 2 Counter({(0, 0): 22, (0, 2): 8, (0, 1): 6})
+
+real	0m18.135s
+user	0m17.799s
+sys	0m0.264s
+RUN_DONE

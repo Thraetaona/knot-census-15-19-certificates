@@ -1,0 +1,29 @@
+CONTROL o3.m9.241 Counter({'pass': 3299, 'skip': 10}) 0e6a41a7453c614627717696cd751f1da7af02e4b395c28032591075aa51cd44
+STAGE o3.m9.241 Counter({'prime': 1118, 'rows': 750, 'pass': 192, 'skip': 26})
+STAGE o3.m9.241 Counter({'prime': 2148, 'rows': 1500, 'pass': 380, 'skip': 82})
+STAGE o3.m9.241 Counter({'prime': 3272, 'rows': 2250, 'pass': 524, 'skip': 98})
+STAGE o3.m9.241 Counter({'prime': 4282, 'rows': 3000, 'pass': 646, 'skip': 120})
+STAGE o3.m9.241 Counter({'prime': 5476, 'rows': 3750, 'pass': 762, 'skip': 126})
+STAGE o3.m9.241 Counter({'prime': 6568, 'rows': 4500, 'pass': 902, 'skip': 138})
+END o3.m9.241 Counter({'prime': 7598, 'rows': 5184, 'pass': 1032, 'skip': 142})
+CONTROL o1.m9.241 Counter({'pass': 3677, 'skip': 6}) 6775471aacfa17344236962634db0c76cc44f06f095659cef3e98bafc69a6e25
+STAGE o1.m9.241 Counter({'rows': 750, 'prime': 382, 'pass': 56, 'skip': 30})
+STAGE o1.m9.241 Counter({'rows': 1500, 'prime': 740, 'pass': 136, 'skip': 62})
+STAGE o1.m9.241 Counter({'rows': 2250, 'prime': 1150, 'pass': 208, 'skip': 78})
+STAGE o1.m9.241 Counter({'rows': 3000, 'prime': 1490, 'pass': 256, 'skip': 100})
+STAGE o1.m9.241 Counter({'rows': 3750, 'prime': 1816, 'pass': 312, 'skip': 106})
+STAGE o1.m9.241 Counter({'rows': 4500, 'prime': 2184, 'pass': 372, 'skip': 118})
+END o1.m9.241 Counter({'rows': 5184, 'prime': 2566, 'pass': 428, 'skip': 122})
+CONTROL o2.m9.241 Counter({'pass': 7247, 'skip': 2}) e76a5f4c1213d2b7003ca8c37f920bad65ea49478fec87a2e11e5c82cdfaa112
+STAGE o2.m9.241 Counter({'rows': 750, 'prime': 348, 'pass': 48, 'skip': 8})
+STAGE o2.m9.241 Counter({'rows': 1500, 'prime': 640, 'pass': 116, 'skip': 34})
+STAGE o2.m9.241 Counter({'rows': 2250, 'prime': 952, 'pass': 156, 'skip': 34})
+STAGE o2.m9.241 Counter({'rows': 3000, 'prime': 1246, 'pass': 186, 'skip': 36})
+STAGE o2.m9.241 Counter({'rows': 3750, 'prime': 1562, 'pass': 222, 'skip': 36})
+STAGE o2.m9.241 Counter({'rows': 4500, 'prime': 1874, 'pass': 260, 'skip': 38})
+END o2.m9.241 Counter({'rows': 5184, 'prime': 2172, 'pass': 300, 'skip': 40})
+
+real	8m19.290s
+user	4m13.736s
+sys	0m0.657s
+RUN_DONE
